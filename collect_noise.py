@@ -1,3 +1,4 @@
+import time
 import requests
 import pandas as pd
 
@@ -15,8 +16,29 @@ params = {
     "$limit": 5000
 }
 
-response = requests.get(url, params=params, timeout=120)
-response.raise_for_status()
+
+for attempt in range(3):
+    try:
+        print(f"Request attempt {attempt + 1} of 3", flush=True)
+
+        response = requests.get(
+            url, params=params, timeout=120
+        )
+
+        response.raise_for_status()
+        break
+
+    except (requests.exceptions.Timeout,
+            requests.exceptions.ConnectionError):
+
+        if attempt == 2:
+            raise SystemExit(
+                "NYC Open Data API is not responding. "
+                "Try again later or use cached data."
+            )
+
+        print("Connection failed. Retrying...", flush=True)
+        time.sleep(5)
 
 df = pd.DataFrame(response.json())
 
