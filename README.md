@@ -57,6 +57,20 @@ python run_pipeline.py
 This automatically runs the entire data pipeline, including
 collecting, cleaning, validating, merging, and saving the data.
 
+If the external APIs are temporarily unavailable, the pipeline
+can also be run using previously collected data:
+
+```bash
+python run_pipeline.py --cached
+```
+
+This option skips the live API requests and uses the previously
+downloaded noise and weather datasets to complete the cleaning,
+validation, merging, and analysis.
+
+The pipeline also includes automatic retries in case of
+temporary connection issues with the NYC Open Data API.
+
 Once the pipeline has finished running, launch the dashboard:
 
 ```bash
@@ -164,7 +178,7 @@ and weekends, and calculated the overall correlation between
 temperature and noise complaints. However, I realized that
 the overall temperature correlation did not tell me how
 complaints differed between cold, cool, warm, and hot days.
-I expanded the code to include these temperature categories.
+I expanded the analysis to include these temperature categories.
 
 Once the analysis was working, I created an interactive
 dashboard using Streamlit and Plotly to make the results
@@ -174,6 +188,17 @@ I also went back to improve the structure of the existing
 code by organizing the transformation process into reusable
 functions, adding additional data validation, automating the
 pipeline, and creating unit tests.
+
+During my final testing, I ran into an issue where the NYC
+Open Data API timed out twice. To address this, I added
+automatic retries and an option to run the pipeline using
+previously collected data.
+
+I successfully tested the cached data option and confirmed
+that it produced the same analytical results without needing
+to access the external APIs. This made the project more
+reliable and easier to reproduce even when the APIs were
+not responding.
 
 The GitHub commit history shows how the project developed
 from the initial data exploration to the final version.
