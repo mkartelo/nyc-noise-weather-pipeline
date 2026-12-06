@@ -1,0 +1,1856 @@
+date,borough,complaints,avg_temperature,max_temperature,min_temperature,precipitation_mm,month,day_of_week,is_weekend,rainy_day
+2025-01-01,Bronx,3669,45.0,51.7,37.3,1.1,January,Wednesday,False,True
+2025-01-01,Brooklyn,636,45.0,51.7,37.3,1.1,January,Wednesday,False,True
+2025-01-01,Manhattan,559,45.0,51.7,37.3,1.1,January,Wednesday,False,True
+2025-01-01,Queens,611,45.0,51.7,37.3,1.1,January,Wednesday,False,True
+2025-01-01,Staten Island,64,45.0,51.7,37.3,1.1,January,Wednesday,False,True
+2025-01-02,Bronx,4557,36.4,41.8,31.5,0.0,January,Thursday,False,False
+2025-01-02,Brooklyn,271,36.4,41.8,31.5,0.0,January,Thursday,False,False
+2025-01-02,Manhattan,418,36.4,41.8,31.5,0.0,January,Thursday,False,False
+2025-01-02,Queens,202,36.4,41.8,31.5,0.0,January,Thursday,False,False
+2025-01-02,Staten Island,32,36.4,41.8,31.5,0.0,January,Thursday,False,False
+2025-01-03,Bronx,2387,32.5,37.8,28.4,0.0,January,Friday,False,False
+2025-01-03,Brooklyn,345,32.5,37.8,28.4,0.0,January,Friday,False,False
+2025-01-03,Manhattan,501,32.5,37.8,28.4,0.0,January,Friday,False,False
+2025-01-03,Queens,262,32.5,37.8,28.4,0.0,January,Friday,False,False
+2025-01-03,Staten Island,47,32.5,37.8,28.4,0.0,January,Friday,False,False
+2025-01-04,Bronx,3143,29.4,31.9,26.2,0.0,January,Saturday,True,False
+2025-01-04,Brooklyn,385,29.4,31.9,26.2,0.0,January,Saturday,True,False
+2025-01-04,Manhattan,451,29.4,31.9,26.2,0.0,January,Saturday,True,False
+2025-01-04,Queens,299,29.4,31.9,26.2,0.0,January,Saturday,True,False
+2025-01-04,Staten Island,53,29.4,31.9,26.2,0.0,January,Saturday,True,False
+2025-01-05,Bronx,5391,28.1,32.7,25.5,0.0,January,Sunday,True,False
+2025-01-05,Brooklyn,429,28.1,32.7,25.5,0.0,January,Sunday,True,False
+2025-01-05,Manhattan,458,28.1,32.7,25.5,0.0,January,Sunday,True,False
+2025-01-05,Queens,329,28.1,32.7,25.5,0.0,January,Sunday,True,False
+2025-01-05,Staten Island,40,28.1,32.7,25.5,0.0,January,Sunday,True,False
+2025-01-06,Bronx,4069,27.6,29.2,19.1,1.7,January,Monday,False,True
+2025-01-06,Brooklyn,297,27.6,29.2,19.1,1.7,January,Monday,False,True
+2025-01-06,Manhattan,383,27.6,29.2,19.1,1.7,January,Monday,False,True
+2025-01-06,Queens,176,27.6,29.2,19.1,1.7,January,Monday,False,True
+2025-01-06,Staten Island,22,27.6,29.2,19.1,1.7,January,Monday,False,True
+2025-01-07,Bronx,2994,22.8,26.7,16.3,0.0,January,Tuesday,False,False
+2025-01-07,Brooklyn,302,22.8,26.7,16.3,0.0,January,Tuesday,False,False
+2025-01-07,Manhattan,304,22.8,26.7,16.3,0.0,January,Tuesday,False,False
+2025-01-07,Queens,164,22.8,26.7,16.3,0.0,January,Tuesday,False,False
+2025-01-07,Staten Island,24,22.8,26.7,16.3,0.0,January,Tuesday,False,False
+2025-01-08,Bronx,1786,24.1,27.6,19.9,0.0,January,Wednesday,False,False
+2025-01-08,Brooklyn,270,24.1,27.6,19.9,0.0,January,Wednesday,False,False
+2025-01-08,Manhattan,280,24.1,27.6,19.9,0.0,January,Wednesday,False,False
+2025-01-08,Queens,195,24.1,27.6,19.9,0.0,January,Wednesday,False,False
+2025-01-08,Staten Island,21,24.1,27.6,19.9,0.0,January,Wednesday,False,False
+2025-01-09,Bronx,3190,24.8,29.4,19.8,0.0,January,Thursday,False,False
+2025-01-09,Brooklyn,266,24.8,29.4,19.8,0.0,January,Thursday,False,False
+2025-01-09,Manhattan,298,24.8,29.4,19.8,0.0,January,Thursday,False,False
+2025-01-09,Queens,170,24.8,29.4,19.8,0.0,January,Thursday,False,False
+2025-01-09,Staten Island,32,24.8,29.4,19.8,0.0,January,Thursday,False,False
+2025-01-10,Bronx,4249,30.6,37.9,25.0,0.0,January,Friday,False,False
+2025-01-10,Brooklyn,375,30.6,37.9,25.0,0.0,January,Friday,False,False
+2025-01-10,Manhattan,398,30.6,37.9,25.0,0.0,January,Friday,False,False
+2025-01-10,Queens,298,30.6,37.9,25.0,0.0,January,Friday,False,False
+2025-01-10,Staten Island,42,30.6,37.9,25.0,0.0,January,Friday,False,False
+2025-01-11,Bronx,3934,29.8,32.8,26.7,2.0,January,Saturday,True,True
+2025-01-11,Brooklyn,435,29.8,32.8,26.7,2.0,January,Saturday,True,True
+2025-01-11,Manhattan,445,29.8,32.8,26.7,2.0,January,Saturday,True,True
+2025-01-11,Queens,298,29.8,32.8,26.7,2.0,January,Saturday,True,True
+2025-01-11,Staten Island,50,29.8,32.8,26.7,2.0,January,Saturday,True,True
+2025-01-12,Bronx,4078,33.1,40.7,28.6,0.0,January,Sunday,True,False
+2025-01-12,Brooklyn,505,33.1,40.7,28.6,0.0,January,Sunday,True,False
+2025-01-12,Manhattan,485,33.1,40.7,28.6,0.0,January,Sunday,True,False
+2025-01-12,Queens,390,33.1,40.7,28.6,0.0,January,Sunday,True,False
+2025-01-12,Staten Island,57,33.1,40.7,28.6,0.0,January,Sunday,True,False
+2025-01-13,Bronx,3313,34.3,44.0,28.6,0.0,January,Monday,False,False
+2025-01-13,Brooklyn,346,34.3,44.0,28.6,0.0,January,Monday,False,False
+2025-01-13,Manhattan,468,34.3,44.0,28.6,0.0,January,Monday,False,False
+2025-01-13,Queens,280,34.3,44.0,28.6,0.0,January,Monday,False,False
+2025-01-13,Staten Island,33,34.3,44.0,28.6,0.0,January,Monday,False,False
+2025-01-14,Bronx,215,28.7,32.7,24.3,0.0,January,Tuesday,False,False
+2025-01-14,Brooklyn,271,28.7,32.7,24.3,0.0,January,Tuesday,False,False
+2025-01-14,Manhattan,338,28.7,32.7,24.3,0.0,January,Tuesday,False,False
+2025-01-14,Queens,286,28.7,32.7,24.3,0.0,January,Tuesday,False,False
+2025-01-14,Staten Island,25,28.7,32.7,24.3,0.0,January,Tuesday,False,False
+2025-01-15,Bronx,207,25.9,30.1,21.8,0.0,January,Wednesday,False,False
+2025-01-15,Brooklyn,307,25.9,30.1,21.8,0.0,January,Wednesday,False,False
+2025-01-15,Manhattan,301,25.9,30.1,21.8,0.0,January,Wednesday,False,False
+2025-01-15,Queens,198,25.9,30.1,21.8,0.0,January,Wednesday,False,False
+2025-01-15,Staten Island,27,25.9,30.1,21.8,0.0,January,Wednesday,False,False
+2025-01-16,Bronx,213,26.4,31.0,21.3,0.3,January,Thursday,False,True
+2025-01-16,Brooklyn,312,26.4,31.0,21.3,0.3,January,Thursday,False,True
+2025-01-16,Manhattan,333,26.4,31.0,21.3,0.3,January,Thursday,False,True
+2025-01-16,Queens,260,26.4,31.0,21.3,0.3,January,Thursday,False,True
+2025-01-16,Staten Island,32,26.4,31.0,21.3,0.3,January,Thursday,False,True
+2025-01-17,Bronx,280,31.0,41.1,23.0,0.0,January,Friday,False,False
+2025-01-17,Brooklyn,349,31.0,41.1,23.0,0.0,January,Friday,False,False
+2025-01-17,Manhattan,435,31.0,41.1,23.0,0.0,January,Friday,False,False
+2025-01-17,Queens,209,31.0,41.1,23.0,0.0,January,Friday,False,False
+2025-01-17,Staten Island,38,31.0,41.1,23.0,0.0,January,Friday,False,False
+2025-01-18,Bronx,440,37.3,43.7,30.4,2.1,January,Saturday,True,True
+2025-01-18,Brooklyn,495,37.3,43.7,30.4,2.1,January,Saturday,True,True
+2025-01-18,Manhattan,536,37.3,43.7,30.4,2.1,January,Saturday,True,True
+2025-01-18,Queens,315,37.3,43.7,30.4,2.1,January,Saturday,True,True
+2025-01-18,Staten Island,40,37.3,43.7,30.4,2.1,January,Saturday,True,True
+2025-01-19,Bronx,397,32.9,36.7,25.2,8.8,January,Sunday,True,True
+2025-01-19,Brooklyn,528,32.9,36.7,25.2,8.8,January,Sunday,True,True
+2025-01-19,Manhattan,465,32.9,36.7,25.2,8.8,January,Sunday,True,True
+2025-01-19,Queens,391,32.9,36.7,25.2,8.8,January,Sunday,True,True
+2025-01-19,Staten Island,31,32.9,36.7,25.2,8.8,January,Sunday,True,True
+2025-01-20,Bronx,304,18.6,25.2,10.5,0.2,January,Monday,False,True
+2025-01-20,Brooklyn,372,18.6,25.2,10.5,0.2,January,Monday,False,True
+2025-01-20,Manhattan,321,18.6,25.2,10.5,0.2,January,Monday,False,True
+2025-01-20,Queens,294,18.6,25.2,10.5,0.2,January,Monday,False,True
+2025-01-20,Staten Island,21,18.6,25.2,10.5,0.2,January,Monday,False,True
+2025-01-21,Bronx,248,11.6,16.9,3.5,0.4,January,Tuesday,False,True
+2025-01-21,Brooklyn,271,11.6,16.9,3.5,0.4,January,Tuesday,False,True
+2025-01-21,Manhattan,329,11.6,16.9,3.5,0.4,January,Tuesday,False,True
+2025-01-21,Queens,208,11.6,16.9,3.5,0.4,January,Tuesday,False,True
+2025-01-21,Staten Island,22,11.6,16.9,3.5,0.4,January,Tuesday,False,True
+2025-01-22,Bronx,242,10.6,17.4,1.8,0.0,January,Wednesday,False,False
+2025-01-22,Brooklyn,280,10.6,17.4,1.8,0.0,January,Wednesday,False,False
+2025-01-22,Manhattan,290,10.6,17.4,1.8,0.0,January,Wednesday,False,False
+2025-01-22,Queens,231,10.6,17.4,1.8,0.0,January,Wednesday,False,False
+2025-01-22,Staten Island,13,10.6,17.4,1.8,0.0,January,Wednesday,False,False
+2025-01-23,Bronx,233,16.8,25.9,8.5,0.0,January,Thursday,False,False
+2025-01-23,Brooklyn,347,16.8,25.9,8.5,0.0,January,Thursday,False,False
+2025-01-23,Manhattan,279,16.8,25.9,8.5,0.0,January,Thursday,False,False
+2025-01-23,Queens,215,16.8,25.9,8.5,0.0,January,Thursday,False,False
+2025-01-23,Staten Island,24,16.8,25.9,8.5,0.0,January,Thursday,False,False
+2025-01-24,Bronx,2599,20.5,30.2,12.7,0.0,January,Friday,False,False
+2025-01-24,Brooklyn,375,20.5,30.2,12.7,0.0,January,Friday,False,False
+2025-01-24,Manhattan,378,20.5,30.2,12.7,0.0,January,Friday,False,False
+2025-01-24,Queens,263,20.5,30.2,12.7,0.0,January,Friday,False,False
+2025-01-24,Staten Island,33,20.5,30.2,12.7,0.0,January,Friday,False,False
+2025-01-25,Bronx,501,19.8,28.4,8.5,0.0,January,Saturday,True,False
+2025-01-25,Brooklyn,388,19.8,28.4,8.5,0.0,January,Saturday,True,False
+2025-01-25,Manhattan,530,19.8,28.4,8.5,0.0,January,Saturday,True,False
+2025-01-25,Queens,276,19.8,28.4,8.5,0.0,January,Saturday,True,False
+2025-01-25,Staten Island,35,19.8,28.4,8.5,0.0,January,Saturday,True,False
+2025-01-26,Bronx,390,30.2,39.4,21.7,0.0,January,Sunday,True,False
+2025-01-26,Brooklyn,541,30.2,39.4,21.7,0.0,January,Sunday,True,False
+2025-01-26,Manhattan,505,30.2,39.4,21.7,0.0,January,Sunday,True,False
+2025-01-26,Queens,316,30.2,39.4,21.7,0.0,January,Sunday,True,False
+2025-01-26,Staten Island,31,30.2,39.4,21.7,0.0,January,Sunday,True,False
+2025-01-27,Bronx,257,30.1,35.7,23.3,0.0,January,Monday,False,False
+2025-01-27,Brooklyn,339,30.1,35.7,23.3,0.0,January,Monday,False,False
+2025-01-27,Manhattan,366,30.1,35.7,23.3,0.0,January,Monday,False,False
+2025-01-27,Queens,255,30.1,35.7,23.3,0.0,January,Monday,False,False
+2025-01-27,Staten Island,34,30.1,35.7,23.3,0.0,January,Monday,False,False
+2025-01-28,Bronx,224,33.2,39.9,26.7,0.0,January,Tuesday,False,False
+2025-01-28,Brooklyn,337,33.2,39.9,26.7,0.0,January,Tuesday,False,False
+2025-01-28,Manhattan,333,33.2,39.9,26.7,0.0,January,Tuesday,False,False
+2025-01-28,Queens,245,33.2,39.9,26.7,0.0,January,Tuesday,False,False
+2025-01-28,Staten Island,35,33.2,39.9,26.7,0.0,January,Tuesday,False,False
+2025-01-29,Bronx,214,39.3,48.5,28.2,0.0,January,Wednesday,False,False
+2025-01-29,Brooklyn,361,39.3,48.5,28.2,0.0,January,Wednesday,False,False
+2025-01-29,Manhattan,320,39.3,48.5,28.2,0.0,January,Wednesday,False,False
+2025-01-29,Queens,229,39.3,48.5,28.2,0.0,January,Wednesday,False,False
+2025-01-29,Staten Island,23,39.3,48.5,28.2,0.0,January,Wednesday,False,False
+2025-01-30,Bronx,214,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-30,Brooklyn,338,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-30,Manhattan,337,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-30,Queens,232,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-30,Staten Island,30,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-30,Unspecified,1,28.5,34.0,20.6,0.0,January,Thursday,False,False
+2025-01-31,Bronx,243,38.9,43.2,33.9,11.2,January,Friday,False,True
+2025-01-31,Brooklyn,375,38.9,43.2,33.9,11.2,January,Friday,False,True
+2025-01-31,Manhattan,429,38.9,43.2,33.9,11.2,January,Friday,False,True
+2025-01-31,Queens,211,38.9,43.2,33.9,11.2,January,Friday,False,True
+2025-01-31,Staten Island,28,38.9,43.2,33.9,11.2,January,Friday,False,True
+2025-02-01,Bronx,340,32.3,42.7,20.1,1.5,February,Saturday,True,True
+2025-02-01,Brooklyn,529,32.3,42.7,20.1,1.5,February,Saturday,True,True
+2025-02-01,Manhattan,637,32.3,42.7,20.1,1.5,February,Saturday,True,True
+2025-02-01,Queens,315,32.3,42.7,20.1,1.5,February,Saturday,True,True
+2025-02-01,Staten Island,50,32.3,42.7,20.1,1.5,February,Saturday,True,True
+2025-02-02,Bronx,395,24.4,34.5,14.8,1.4,February,Sunday,True,True
+2025-02-02,Brooklyn,495,24.4,34.5,14.8,1.4,February,Sunday,True,True
+2025-02-02,Manhattan,480,24.4,34.5,14.8,1.4,February,Sunday,True,True
+2025-02-02,Queens,325,24.4,34.5,14.8,1.4,February,Sunday,True,True
+2025-02-02,Staten Island,43,24.4,34.5,14.8,1.4,February,Sunday,True,True
+2025-02-03,Bronx,209,35.7,43.2,26.4,0.4,February,Monday,False,True
+2025-02-03,Brooklyn,342,35.7,43.2,26.4,0.4,February,Monday,False,True
+2025-02-03,Manhattan,393,35.7,43.2,26.4,0.4,February,Monday,False,True
+2025-02-03,Queens,205,35.7,43.2,26.4,0.4,February,Monday,False,True
+2025-02-03,Staten Island,34,35.7,43.2,26.4,0.4,February,Monday,False,True
+2025-02-04,Bronx,1211,38.1,43.1,28.0,0.0,February,Tuesday,False,False
+2025-02-04,Brooklyn,335,38.1,43.1,28.0,0.0,February,Tuesday,False,False
+2025-02-04,Manhattan,324,38.1,43.1,28.0,0.0,February,Tuesday,False,False
+2025-02-04,Queens,218,38.1,43.1,28.0,0.0,February,Tuesday,False,False
+2025-02-04,Staten Island,39,38.1,43.1,28.0,0.0,February,Tuesday,False,False
+2025-02-05,Bronx,316,29.4,35.2,25.8,0.0,February,Wednesday,False,False
+2025-02-05,Brooklyn,293,29.4,35.2,25.8,0.0,February,Wednesday,False,False
+2025-02-05,Manhattan,449,29.4,35.2,25.8,0.0,February,Wednesday,False,False
+2025-02-05,Queens,247,29.4,35.2,25.8,0.0,February,Wednesday,False,False
+2025-02-05,Staten Island,30,29.4,35.2,25.8,0.0,February,Wednesday,False,False
+2025-02-06,Bronx,249,34.2,40.2,29.3,8.5,February,Thursday,False,True
+2025-02-06,Brooklyn,332,34.2,40.2,29.3,8.5,February,Thursday,False,True
+2025-02-06,Manhattan,270,34.2,40.2,29.3,8.5,February,Thursday,False,True
+2025-02-06,Queens,197,34.2,40.2,29.3,8.5,February,Thursday,False,True
+2025-02-06,Staten Island,40,34.2,40.2,29.3,8.5,February,Thursday,False,True
+2025-02-07,Bronx,327,34.2,41.2,26.2,0.0,February,Friday,False,False
+2025-02-07,Brooklyn,357,34.2,41.2,26.2,0.0,February,Friday,False,False
+2025-02-07,Manhattan,451,34.2,41.2,26.2,0.0,February,Friday,False,False
+2025-02-07,Queens,232,34.2,41.2,26.2,0.0,February,Friday,False,False
+2025-02-07,Staten Island,45,34.2,41.2,26.2,0.0,February,Friday,False,False
+2025-02-08,Bronx,353,28.8,34.1,24.0,10.0,February,Saturday,True,True
+2025-02-08,Brooklyn,491,28.8,34.1,24.0,10.0,February,Saturday,True,True
+2025-02-08,Manhattan,474,28.8,34.1,24.0,10.0,February,Saturday,True,True
+2025-02-08,Queens,344,28.8,34.1,24.0,10.0,February,Saturday,True,True
+2025-02-08,Staten Island,28,28.8,34.1,24.0,10.0,February,Saturday,True,True
+2025-02-09,Bronx,322,31.8,34.5,27.8,4.2,February,Sunday,True,True
+2025-02-09,Brooklyn,415,31.8,34.5,27.8,4.2,February,Sunday,True,True
+2025-02-09,Manhattan,434,31.8,34.5,27.8,4.2,February,Sunday,True,True
+2025-02-09,Queens,306,31.8,34.5,27.8,4.2,February,Sunday,True,True
+2025-02-09,Staten Island,42,31.8,34.5,27.8,4.2,February,Sunday,True,True
+2025-02-10,Bronx,242,27.9,33.1,19.0,0.0,February,Monday,False,False
+2025-02-10,Brooklyn,313,27.9,33.1,19.0,0.0,February,Monday,False,False
+2025-02-10,Manhattan,352,27.9,33.1,19.0,0.0,February,Monday,False,False
+2025-02-10,Queens,237,27.9,33.1,19.0,0.0,February,Monday,False,False
+2025-02-10,Staten Island,20,27.9,33.1,19.0,0.0,February,Monday,False,False
+2025-02-11,Bronx,221,24.8,31.7,15.4,1.9,February,Tuesday,False,True
+2025-02-11,Brooklyn,311,24.8,31.7,15.4,1.9,February,Tuesday,False,True
+2025-02-11,Manhattan,287,24.8,31.7,15.4,1.9,February,Tuesday,False,True
+2025-02-11,Queens,226,24.8,31.7,15.4,1.9,February,Tuesday,False,True
+2025-02-11,Staten Island,22,24.8,31.7,15.4,1.9,February,Tuesday,False,True
+2025-02-12,Bronx,273,31.0,33.7,28.1,4.0,February,Wednesday,False,True
+2025-02-12,Brooklyn,273,31.0,33.7,28.1,4.0,February,Wednesday,False,True
+2025-02-12,Manhattan,290,31.0,33.7,28.1,4.0,February,Wednesday,False,True
+2025-02-12,Queens,172,31.0,33.7,28.1,4.0,February,Wednesday,False,True
+2025-02-12,Staten Island,33,31.0,33.7,28.1,4.0,February,Wednesday,False,True
+2025-02-13,Bronx,363,38.1,45.0,31.4,6.4,February,Thursday,False,True
+2025-02-13,Brooklyn,302,38.1,45.0,31.4,6.4,February,Thursday,False,True
+2025-02-13,Manhattan,279,38.1,45.0,31.4,6.4,February,Thursday,False,True
+2025-02-13,Queens,235,38.1,45.0,31.4,6.4,February,Thursday,False,True
+2025-02-13,Staten Island,32,38.1,45.0,31.4,6.4,February,Thursday,False,True
+2025-02-14,Bronx,280,29.8,33.9,26.3,0.0,February,Friday,False,False
+2025-02-14,Brooklyn,395,29.8,33.9,26.3,0.0,February,Friday,False,False
+2025-02-14,Manhattan,483,29.8,33.9,26.3,0.0,February,Friday,False,False
+2025-02-14,Queens,251,29.8,33.9,26.3,0.0,February,Friday,False,False
+2025-02-14,Staten Island,42,29.8,33.9,26.3,0.0,February,Friday,False,False
+2025-02-15,Bronx,358,30.6,35.1,24.8,8.5,February,Saturday,True,True
+2025-02-15,Brooklyn,456,30.6,35.1,24.8,8.5,February,Saturday,True,True
+2025-02-15,Manhattan,415,30.6,35.1,24.8,8.5,February,Saturday,True,True
+2025-02-15,Queens,318,30.6,35.1,24.8,8.5,February,Saturday,True,True
+2025-02-15,Staten Island,45,30.6,35.1,24.8,8.5,February,Saturday,True,True
+2025-02-16,Bronx,355,37.3,45.5,31.3,21.5,February,Sunday,True,True
+2025-02-16,Brooklyn,417,37.3,45.5,31.3,21.5,February,Sunday,True,True
+2025-02-16,Manhattan,417,37.3,45.5,31.3,21.5,February,Sunday,True,True
+2025-02-16,Queens,257,37.3,45.5,31.3,21.5,February,Sunday,True,True
+2025-02-16,Staten Island,28,37.3,45.5,31.3,21.5,February,Sunday,True,True
+2025-02-17,Bronx,232,29.0,31.9,25.2,0.0,February,Monday,False,False
+2025-02-17,Brooklyn,362,29.0,31.9,25.2,0.0,February,Monday,False,False
+2025-02-17,Manhattan,328,29.0,31.9,25.2,0.0,February,Monday,False,False
+2025-02-17,Queens,209,29.0,31.9,25.2,0.0,February,Monday,False,False
+2025-02-17,Staten Island,29,29.0,31.9,25.2,0.0,February,Monday,False,False
+2025-02-18,Bronx,848,22.2,26.7,16.9,0.0,February,Tuesday,False,False
+2025-02-18,Brooklyn,325,22.2,26.7,16.9,0.0,February,Tuesday,False,False
+2025-02-18,Manhattan,278,22.2,26.7,16.9,0.0,February,Tuesday,False,False
+2025-02-18,Queens,230,22.2,26.7,16.9,0.0,February,Tuesday,False,False
+2025-02-18,Staten Island,21,22.2,26.7,16.9,0.0,February,Tuesday,False,False
+2025-02-19,Bronx,1611,22.8,30.1,15.2,0.0,February,Wednesday,False,False
+2025-02-19,Brooklyn,315,22.8,30.1,15.2,0.0,February,Wednesday,False,False
+2025-02-19,Manhattan,297,22.8,30.1,15.2,0.0,February,Wednesday,False,False
+2025-02-19,Queens,265,22.8,30.1,15.2,0.0,February,Wednesday,False,False
+2025-02-19,Staten Island,24,22.8,30.1,15.2,0.0,February,Wednesday,False,False
+2025-02-20,Bronx,212,23.3,30.2,16.3,0.9,February,Thursday,False,True
+2025-02-20,Brooklyn,347,23.3,30.2,16.3,0.9,February,Thursday,False,True
+2025-02-20,Manhattan,330,23.3,30.2,16.3,0.9,February,Thursday,False,True
+2025-02-20,Queens,255,23.3,30.2,16.3,0.9,February,Thursday,False,True
+2025-02-20,Staten Island,38,23.3,30.2,16.3,0.9,February,Thursday,False,True
+2025-02-21,Bronx,291,24.9,31.6,20.6,0.0,February,Friday,False,False
+2025-02-21,Brooklyn,347,24.9,31.6,20.6,0.0,February,Friday,False,False
+2025-02-21,Manhattan,365,24.9,31.6,20.6,0.0,February,Friday,False,False
+2025-02-21,Queens,281,24.9,31.6,20.6,0.0,February,Friday,False,False
+2025-02-21,Staten Island,41,24.9,31.6,20.6,0.0,February,Friday,False,False
+2025-02-22,Bronx,748,28.5,38.7,18.4,0.0,February,Saturday,True,False
+2025-02-22,Brooklyn,584,28.5,38.7,18.4,0.0,February,Saturday,True,False
+2025-02-22,Manhattan,521,28.5,38.7,18.4,0.0,February,Saturday,True,False
+2025-02-22,Queens,338,28.5,38.7,18.4,0.0,February,Saturday,True,False
+2025-02-22,Staten Island,44,28.5,38.7,18.4,0.0,February,Saturday,True,False
+2025-02-23,Bronx,1249,36.6,46.4,28.5,0.0,February,Sunday,True,False
+2025-02-23,Brooklyn,561,36.6,46.4,28.5,0.0,February,Sunday,True,False
+2025-02-23,Manhattan,487,36.6,46.4,28.5,0.0,February,Sunday,True,False
+2025-02-23,Queens,438,36.6,46.4,28.5,0.0,February,Sunday,True,False
+2025-02-23,Staten Island,31,36.6,46.4,28.5,0.0,February,Sunday,True,False
+2025-02-24,Bronx,405,38.5,47.0,28.8,0.0,February,Monday,False,False
+2025-02-24,Brooklyn,381,38.5,47.0,28.8,0.0,February,Monday,False,False
+2025-02-24,Manhattan,363,38.5,47.0,28.8,0.0,February,Monday,False,False
+2025-02-24,Queens,214,38.5,47.0,28.8,0.0,February,Monday,False,False
+2025-02-24,Staten Island,30,38.5,47.0,28.8,0.0,February,Monday,False,False
+2025-02-25,Bronx,252,44.7,54.7,38.5,0.0,February,Tuesday,False,False
+2025-02-25,Brooklyn,336,44.7,54.7,38.5,0.0,February,Tuesday,False,False
+2025-02-25,Manhattan,387,44.7,54.7,38.5,0.0,February,Tuesday,False,False
+2025-02-25,Queens,277,44.7,54.7,38.5,0.0,February,Tuesday,False,False
+2025-02-25,Staten Island,35,44.7,54.7,38.5,0.0,February,Tuesday,False,False
+2025-02-26,Bronx,264,45.1,56.8,36.0,0.2,February,Wednesday,False,True
+2025-02-26,Brooklyn,389,45.1,56.8,36.0,0.2,February,Wednesday,False,True
+2025-02-26,Manhattan,382,45.1,56.8,36.0,0.2,February,Wednesday,False,True
+2025-02-26,Queens,251,45.1,56.8,36.0,0.2,February,Wednesday,False,True
+2025-02-26,Staten Island,20,45.1,56.8,36.0,0.2,February,Wednesday,False,True
+2025-02-27,Bronx,229,47.4,53.9,40.5,9.1,February,Thursday,False,True
+2025-02-27,Brooklyn,363,47.4,53.9,40.5,9.1,February,Thursday,False,True
+2025-02-27,Manhattan,344,47.4,53.9,40.5,9.1,February,Thursday,False,True
+2025-02-27,Queens,260,47.4,53.9,40.5,9.1,February,Thursday,False,True
+2025-02-27,Staten Island,25,47.4,53.9,40.5,9.1,February,Thursday,False,True
+2025-02-28,Bronx,280,42.9,49.6,35.0,0.0,February,Friday,False,False
+2025-02-28,Brooklyn,422,42.9,49.6,35.0,0.0,February,Friday,False,False
+2025-02-28,Manhattan,410,42.9,49.6,35.0,0.0,February,Friday,False,False
+2025-02-28,Queens,290,42.9,49.6,35.0,0.0,February,Friday,False,False
+2025-02-28,Staten Island,54,42.9,49.6,35.0,0.0,February,Friday,False,False
+2025-03-01,Bronx,369,44.0,60.9,25.0,0.0,March,Saturday,True,False
+2025-03-01,Brooklyn,560,44.0,60.9,25.0,0.0,March,Saturday,True,False
+2025-03-01,Manhattan,510,44.0,60.9,25.0,0.0,March,Saturday,True,False
+2025-03-01,Queens,373,44.0,60.9,25.0,0.0,March,Saturday,True,False
+2025-03-01,Staten Island,46,44.0,60.9,25.0,0.0,March,Saturday,True,False
+2025-03-02,Bronx,404,25.8,33.1,18.9,0.0,March,Sunday,True,False
+2025-03-02,Brooklyn,523,25.8,33.1,18.9,0.0,March,Sunday,True,False
+2025-03-02,Manhattan,395,25.8,33.1,18.9,0.0,March,Sunday,True,False
+2025-03-02,Queens,337,25.8,33.1,18.9,0.0,March,Sunday,True,False
+2025-03-02,Staten Island,35,25.8,33.1,18.9,0.0,March,Sunday,True,False
+2025-03-03,Bronx,229,29.5,38.7,22.0,0.0,March,Monday,False,False
+2025-03-03,Brooklyn,368,29.5,38.7,22.0,0.0,March,Monday,False,False
+2025-03-03,Manhattan,315,29.5,38.7,22.0,0.0,March,Monday,False,False
+2025-03-03,Queens,256,29.5,38.7,22.0,0.0,March,Monday,False,False
+2025-03-03,Staten Island,35,29.5,38.7,22.0,0.0,March,Monday,False,False
+2025-03-04,Bronx,203,41.2,55.3,28.5,0.0,March,Tuesday,False,False
+2025-03-04,Brooklyn,350,41.2,55.3,28.5,0.0,March,Tuesday,False,False
+2025-03-04,Manhattan,315,41.2,55.3,28.5,0.0,March,Tuesday,False,False
+2025-03-04,Queens,237,41.2,55.3,28.5,0.0,March,Tuesday,False,False
+2025-03-04,Staten Island,40,41.2,55.3,28.5,0.0,March,Tuesday,False,False
+2025-03-05,Bronx,196,49.8,54.7,42.3,41.9,March,Wednesday,False,True
+2025-03-05,Brooklyn,295,49.8,54.7,42.3,41.9,March,Wednesday,False,True
+2025-03-05,Manhattan,258,49.8,54.7,42.3,41.9,March,Wednesday,False,True
+2025-03-05,Queens,188,49.8,54.7,42.3,41.9,March,Wednesday,False,True
+2025-03-05,Staten Island,25,49.8,54.7,42.3,41.9,March,Wednesday,False,True
+2025-03-06,Bronx,208,48.7,54.0,33.2,0.2,March,Thursday,False,True
+2025-03-06,Brooklyn,326,48.7,54.0,33.2,0.2,March,Thursday,False,True
+2025-03-06,Manhattan,371,48.7,54.0,33.2,0.2,March,Thursday,False,True
+2025-03-06,Queens,208,48.7,54.0,33.2,0.2,March,Thursday,False,True
+2025-03-06,Staten Island,29,48.7,54.0,33.2,0.2,March,Thursday,False,True
+2025-03-07,Bronx,440,39.1,46.9,30.3,0.0,March,Friday,False,False
+2025-03-07,Brooklyn,408,39.1,46.9,30.3,0.0,March,Friday,False,False
+2025-03-07,Manhattan,441,39.1,46.9,30.3,0.0,March,Friday,False,False
+2025-03-07,Queens,276,39.1,46.9,30.3,0.0,March,Friday,False,False
+2025-03-07,Staten Island,36,39.1,46.9,30.3,0.0,March,Friday,False,False
+2025-03-08,Bronx,1956,38.3,43.2,32.8,0.0,March,Saturday,True,False
+2025-03-08,Brooklyn,561,38.3,43.2,32.8,0.0,March,Saturday,True,False
+2025-03-08,Manhattan,547,38.3,43.2,32.8,0.0,March,Saturday,True,False
+2025-03-08,Queens,323,38.3,43.2,32.8,0.0,March,Saturday,True,False
+2025-03-08,Staten Island,54,38.3,43.2,32.8,0.0,March,Saturday,True,False
+2025-03-09,Bronx,353,38.9,50.9,27.8,0.0,March,Sunday,True,False
+2025-03-09,Brooklyn,528,38.9,50.9,27.8,0.0,March,Sunday,True,False
+2025-03-09,Manhattan,465,38.9,50.9,27.8,0.0,March,Sunday,True,False
+2025-03-09,Queens,379,38.9,50.9,27.8,0.0,March,Sunday,True,False
+2025-03-09,Staten Island,39,38.9,50.9,27.8,0.0,March,Sunday,True,False
+2025-03-10,Bronx,335,49.4,62.9,38.7,0.0,March,Monday,False,False
+2025-03-10,Brooklyn,407,49.4,62.9,38.7,0.0,March,Monday,False,False
+2025-03-10,Manhattan,443,49.4,62.9,38.7,0.0,March,Monday,False,False
+2025-03-10,Queens,299,49.4,62.9,38.7,0.0,March,Monday,False,False
+2025-03-10,Staten Island,48,49.4,62.9,38.7,0.0,March,Monday,False,False
+2025-03-11,Bronx,763,49.3,61.1,37.0,0.0,March,Tuesday,False,False
+2025-03-11,Brooklyn,494,49.3,61.1,37.0,0.0,March,Tuesday,False,False
+2025-03-11,Manhattan,483,49.3,61.1,37.0,0.0,March,Tuesday,False,False
+2025-03-11,Queens,240,49.3,61.1,37.0,0.0,March,Tuesday,False,False
+2025-03-11,Staten Island,46,49.3,61.1,37.0,0.0,March,Tuesday,False,False
+2025-03-12,Bronx,310,44.9,52.5,37.2,0.0,March,Wednesday,False,False
+2025-03-12,Brooklyn,419,44.9,52.5,37.2,0.0,March,Wednesday,False,False
+2025-03-12,Manhattan,402,44.9,52.5,37.2,0.0,March,Wednesday,False,False
+2025-03-12,Queens,238,44.9,52.5,37.2,0.0,March,Wednesday,False,False
+2025-03-12,Staten Island,32,44.9,52.5,37.2,0.0,March,Wednesday,False,False
+2025-03-13,Bronx,217,42.2,50.8,35.6,0.0,March,Thursday,False,False
+2025-03-13,Brooklyn,601,42.2,50.8,35.6,0.0,March,Thursday,False,False
+2025-03-13,Manhattan,410,42.2,50.8,35.6,0.0,March,Thursday,False,False
+2025-03-13,Queens,311,42.2,50.8,35.6,0.0,March,Thursday,False,False
+2025-03-13,Staten Island,45,42.2,50.8,35.6,0.0,March,Thursday,False,False
+2025-03-14,Bronx,342,43.0,55.3,33.4,0.0,March,Friday,False,False
+2025-03-14,Brooklyn,633,43.0,55.3,33.4,0.0,March,Friday,False,False
+2025-03-14,Manhattan,483,43.0,55.3,33.4,0.0,March,Friday,False,False
+2025-03-14,Queens,297,43.0,55.3,33.4,0.0,March,Friday,False,False
+2025-03-14,Staten Island,64,43.0,55.3,33.4,0.0,March,Friday,False,False
+2025-03-15,Bronx,445,44.1,48.7,38.6,0.5,March,Saturday,True,True
+2025-03-15,Brooklyn,689,44.1,48.7,38.6,0.5,March,Saturday,True,True
+2025-03-15,Manhattan,646,44.1,48.7,38.6,0.5,March,Saturday,True,True
+2025-03-15,Queens,454,44.1,48.7,38.6,0.5,March,Saturday,True,True
+2025-03-15,Staten Island,52,44.1,48.7,38.6,0.5,March,Saturday,True,True
+2025-03-16,Bronx,528,55.4,60.6,45.8,8.6,March,Sunday,True,True
+2025-03-16,Brooklyn,678,55.4,60.6,45.8,8.6,March,Sunday,True,True
+2025-03-16,Manhattan,472,55.4,60.6,45.8,8.6,March,Sunday,True,True
+2025-03-16,Queens,391,55.4,60.6,45.8,8.6,March,Sunday,True,True
+2025-03-16,Staten Island,35,55.4,60.6,45.8,8.6,March,Sunday,True,True
+2025-03-17,Bronx,278,52.0,58.3,36.1,30.5,March,Monday,False,True
+2025-03-17,Brooklyn,346,52.0,58.3,36.1,30.5,March,Monday,False,True
+2025-03-17,Manhattan,383,52.0,58.3,36.1,30.5,March,Monday,False,True
+2025-03-17,Queens,265,52.0,58.3,36.1,30.5,March,Monday,False,True
+2025-03-17,Staten Island,32,52.0,58.3,36.1,30.5,March,Monday,False,True
+2025-03-18,Bronx,293,44.6,57.5,33.3,0.0,March,Tuesday,False,False
+2025-03-18,Brooklyn,441,44.6,57.5,33.3,0.0,March,Tuesday,False,False
+2025-03-18,Manhattan,450,44.6,57.5,33.3,0.0,March,Tuesday,False,False
+2025-03-18,Queens,303,44.6,57.5,33.3,0.0,March,Tuesday,False,False
+2025-03-18,Staten Island,37,44.6,57.5,33.3,0.0,March,Tuesday,False,False
+2025-03-19,Bronx,322,46.5,57.6,37.0,0.0,March,Wednesday,False,False
+2025-03-19,Brooklyn,411,46.5,57.6,37.0,0.0,March,Wednesday,False,False
+2025-03-19,Manhattan,459,46.5,57.6,37.0,0.0,March,Wednesday,False,False
+2025-03-19,Queens,359,46.5,57.6,37.0,0.0,March,Wednesday,False,False
+2025-03-19,Staten Island,31,46.5,57.6,37.0,0.0,March,Wednesday,False,False
+2025-03-20,Bronx,255,46.3,50.2,42.0,15.0,March,Thursday,False,True
+2025-03-20,Brooklyn,337,46.3,50.2,42.0,15.0,March,Thursday,False,True
+2025-03-20,Manhattan,344,46.3,50.2,42.0,15.0,March,Thursday,False,True
+2025-03-20,Queens,210,46.3,50.2,42.0,15.0,March,Thursday,False,True
+2025-03-20,Staten Island,25,46.3,50.2,42.0,15.0,March,Thursday,False,True
+2025-03-21,Bronx,227,43.4,48.9,36.3,3.7,March,Friday,False,True
+2025-03-21,Brooklyn,415,43.4,48.9,36.3,3.7,March,Friday,False,True
+2025-03-21,Manhattan,388,43.4,48.9,36.3,3.7,March,Friday,False,True
+2025-03-21,Queens,329,43.4,48.9,36.3,3.7,March,Friday,False,True
+2025-03-21,Staten Island,32,43.4,48.9,36.3,3.7,March,Friday,False,True
+2025-03-22,Bronx,416,47.1,61.6,36.5,0.0,March,Saturday,True,False
+2025-03-22,Brooklyn,693,47.1,61.6,36.5,0.0,March,Saturday,True,False
+2025-03-22,Manhattan,690,47.1,61.6,36.5,0.0,March,Saturday,True,False
+2025-03-22,Queens,460,47.1,61.6,36.5,0.0,March,Saturday,True,False
+2025-03-22,Staten Island,65,47.1,61.6,36.5,0.0,March,Saturday,True,False
+2025-03-23,Bronx,440,37.7,46.9,27.6,0.0,March,Sunday,True,False
+2025-03-23,Brooklyn,557,37.7,46.9,27.6,0.0,March,Sunday,True,False
+2025-03-23,Manhattan,561,37.7,46.9,27.6,0.0,March,Sunday,True,False
+2025-03-23,Queens,493,37.7,46.9,27.6,0.0,March,Sunday,True,False
+2025-03-23,Staten Island,49,37.7,46.9,27.6,0.0,March,Sunday,True,False
+2025-03-24,Bronx,242,45.0,51.1,39.7,13.7,March,Monday,False,True
+2025-03-24,Brooklyn,335,45.0,51.1,39.7,13.7,March,Monday,False,True
+2025-03-24,Manhattan,330,45.0,51.1,39.7,13.7,March,Monday,False,True
+2025-03-24,Queens,228,45.0,51.1,39.7,13.7,March,Monday,False,True
+2025-03-24,Staten Island,16,45.0,51.1,39.7,13.7,March,Monday,False,True
+2025-03-25,Bronx,282,48.8,57.7,40.8,0.0,March,Tuesday,False,False
+2025-03-25,Brooklyn,519,48.8,57.7,40.8,0.0,March,Tuesday,False,False
+2025-03-25,Manhattan,406,48.8,57.7,40.8,0.0,March,Tuesday,False,False
+2025-03-25,Queens,303,48.8,57.7,40.8,0.0,March,Tuesday,False,False
+2025-03-25,Staten Island,39,48.8,57.7,40.8,0.0,March,Tuesday,False,False
+2025-03-26,Bronx,282,42.5,50.5,35.2,0.3,March,Wednesday,False,True
+2025-03-26,Brooklyn,425,42.5,50.5,35.2,0.3,March,Wednesday,False,True
+2025-03-26,Manhattan,509,42.5,50.5,35.2,0.3,March,Wednesday,False,True
+2025-03-26,Queens,297,42.5,50.5,35.2,0.3,March,Wednesday,False,True
+2025-03-26,Staten Island,36,42.5,50.5,35.2,0.3,March,Wednesday,False,True
+2025-03-27,Bronx,256,40.5,49.8,31.1,0.0,March,Thursday,False,False
+2025-03-27,Brooklyn,457,40.5,49.8,31.1,0.0,March,Thursday,False,False
+2025-03-27,Manhattan,429,40.5,49.8,31.1,0.0,March,Thursday,False,False
+2025-03-27,Queens,267,40.5,49.8,31.1,0.0,March,Thursday,False,False
+2025-03-27,Staten Island,44,40.5,49.8,31.1,0.0,March,Thursday,False,False
+2025-03-28,Bronx,409,50.6,60.4,40.2,1.3,March,Friday,False,True
+2025-03-28,Brooklyn,577,50.6,60.4,40.2,1.3,March,Friday,False,True
+2025-03-28,Manhattan,543,50.6,60.4,40.2,1.3,March,Friday,False,True
+2025-03-28,Queens,341,50.6,60.4,40.2,1.3,March,Friday,False,True
+2025-03-28,Staten Island,41,50.6,60.4,40.2,1.3,March,Friday,False,True
+2025-03-29,Bronx,617,60.6,79.7,43.4,7.3,March,Saturday,True,True
+2025-03-29,Brooklyn,804,60.6,79.7,43.4,7.3,March,Saturday,True,True
+2025-03-29,Manhattan,771,60.6,79.7,43.4,7.3,March,Saturday,True,True
+2025-03-29,Queens,596,60.6,79.7,43.4,7.3,March,Saturday,True,True
+2025-03-29,Staten Island,69,60.6,79.7,43.4,7.3,March,Saturday,True,True
+2025-03-30,Bronx,614,47.8,57.0,42.2,0.5,March,Sunday,True,True
+2025-03-30,Brooklyn,594,47.8,57.0,42.2,0.5,March,Sunday,True,True
+2025-03-30,Manhattan,509,47.8,57.0,42.2,0.5,March,Sunday,True,True
+2025-03-30,Queens,623,47.8,57.0,42.2,0.5,March,Sunday,True,True
+2025-03-30,Staten Island,65,47.8,57.0,42.2,0.5,March,Sunday,True,True
+2025-03-31,Bronx,292,62.5,75.3,46.7,41.0,March,Monday,False,True
+2025-03-31,Brooklyn,361,62.5,75.3,46.7,41.0,March,Monday,False,True
+2025-03-31,Manhattan,375,62.5,75.3,46.7,41.0,March,Monday,False,True
+2025-03-31,Queens,226,62.5,75.3,46.7,41.0,March,Monday,False,True
+2025-03-31,Staten Island,35,62.5,75.3,46.7,41.0,March,Monday,False,True
+2025-04-01,Bronx,229,47.1,59.8,38.3,4.6,April,Tuesday,False,True
+2025-04-01,Brooklyn,395,47.1,59.8,38.3,4.6,April,Tuesday,False,True
+2025-04-01,Manhattan,382,47.1,59.8,38.3,4.6,April,Tuesday,False,True
+2025-04-01,Queens,218,47.1,59.8,38.3,4.6,April,Tuesday,False,True
+2025-04-01,Staten Island,51,47.1,59.8,38.3,4.6,April,Tuesday,False,True
+2025-04-02,Bronx,231,40.6,47.3,32.4,0.0,April,Wednesday,False,False
+2025-04-02,Brooklyn,374,40.6,47.3,32.4,0.0,April,Wednesday,False,False
+2025-04-02,Manhattan,369,40.6,47.3,32.4,0.0,April,Wednesday,False,False
+2025-04-02,Queens,179,40.6,47.3,32.4,0.0,April,Wednesday,False,False
+2025-04-02,Staten Island,40,40.6,47.3,32.4,0.0,April,Wednesday,False,False
+2025-04-03,Bronx,341,60.5,72.4,44.7,1.5,April,Thursday,False,True
+2025-04-03,Brooklyn,480,60.5,72.4,44.7,1.5,April,Thursday,False,True
+2025-04-03,Manhattan,507,60.5,72.4,44.7,1.5,April,Thursday,False,True
+2025-04-03,Queens,258,60.5,72.4,44.7,1.5,April,Thursday,False,True
+2025-04-03,Staten Island,46,60.5,72.4,44.7,1.5,April,Thursday,False,True
+2025-04-04,Bronx,437,62.8,69.5,53.8,7.2,April,Friday,False,True
+2025-04-04,Brooklyn,693,62.8,69.5,53.8,7.2,April,Friday,False,True
+2025-04-04,Manhattan,654,62.8,69.5,53.8,7.2,April,Friday,False,True
+2025-04-04,Queens,388,62.8,69.5,53.8,7.2,April,Friday,False,True
+2025-04-04,Staten Island,71,62.8,69.5,53.8,7.2,April,Friday,False,True
+2025-04-05,Bronx,484,48.6,53.8,42.8,1.5,April,Saturday,True,True
+2025-04-05,Brooklyn,685,48.6,53.8,42.8,1.5,April,Saturday,True,True
+2025-04-05,Manhattan,624,48.6,53.8,42.8,1.5,April,Saturday,True,True
+2025-04-05,Queens,429,48.6,53.8,42.8,1.5,April,Saturday,True,True
+2025-04-05,Staten Island,53,48.6,53.8,42.8,1.5,April,Saturday,True,True
+2025-04-06,Bronx,487,50.0,59.9,43.4,3.1,April,Sunday,True,True
+2025-04-06,Brooklyn,598,50.0,59.9,43.4,3.1,April,Sunday,True,True
+2025-04-06,Manhattan,621,50.0,59.9,43.4,3.1,April,Sunday,True,True
+2025-04-06,Queens,491,50.0,59.9,43.4,3.1,April,Sunday,True,True
+2025-04-06,Staten Island,46,50.0,59.9,43.4,3.1,April,Sunday,True,True
+2025-04-07,Bronx,313,42.8,47.7,40.0,8.5,April,Monday,False,True
+2025-04-07,Brooklyn,340,42.8,47.7,40.0,8.5,April,Monday,False,True
+2025-04-07,Manhattan,315,42.8,47.7,40.0,8.5,April,Monday,False,True
+2025-04-07,Queens,235,42.8,47.7,40.0,8.5,April,Monday,False,True
+2025-04-07,Staten Island,25,42.8,47.7,40.0,8.5,April,Monday,False,True
+2025-04-08,Bronx,209,40.0,44.2,33.4,0.0,April,Tuesday,False,False
+2025-04-08,Brooklyn,309,40.0,44.2,33.4,0.0,April,Tuesday,False,False
+2025-04-08,Manhattan,387,40.0,44.2,33.4,0.0,April,Tuesday,False,False
+2025-04-08,Queens,248,40.0,44.2,33.4,0.0,April,Tuesday,False,False
+2025-04-08,Staten Island,34,40.0,44.2,33.4,0.0,April,Tuesday,False,False
+2025-04-09,Bronx,202,38.0,47.2,29.0,0.0,April,Wednesday,False,False
+2025-04-09,Brooklyn,369,38.0,47.2,29.0,0.0,April,Wednesday,False,False
+2025-04-09,Manhattan,478,38.0,47.2,29.0,0.0,April,Wednesday,False,False
+2025-04-09,Queens,257,38.0,47.2,29.0,0.0,April,Wednesday,False,False
+2025-04-09,Staten Island,30,38.0,47.2,29.0,0.0,April,Wednesday,False,False
+2025-04-10,Bronx,222,41.4,49.2,35.0,0.7,April,Thursday,False,True
+2025-04-10,Brooklyn,400,41.4,49.2,35.0,0.7,April,Thursday,False,True
+2025-04-10,Manhattan,379,41.4,49.2,35.0,0.7,April,Thursday,False,True
+2025-04-10,Queens,258,41.4,49.2,35.0,0.7,April,Thursday,False,True
+2025-04-10,Staten Island,46,41.4,49.2,35.0,0.7,April,Thursday,False,True
+2025-04-11,Bronx,248,42.6,45.4,40.2,14.1,April,Friday,False,True
+2025-04-11,Brooklyn,352,42.6,45.4,40.2,14.1,April,Friday,False,True
+2025-04-11,Manhattan,390,42.6,45.4,40.2,14.1,April,Friday,False,True
+2025-04-11,Queens,221,42.6,45.4,40.2,14.1,April,Friday,False,True
+2025-04-11,Staten Island,25,42.6,45.4,40.2,14.1,April,Friday,False,True
+2025-04-12,Bronx,342,39.0,42.3,35.0,14.8,April,Saturday,True,True
+2025-04-12,Brooklyn,512,39.0,42.3,35.0,14.8,April,Saturday,True,True
+2025-04-12,Manhattan,473,39.0,42.3,35.0,14.8,April,Saturday,True,True
+2025-04-12,Queens,304,39.0,42.3,35.0,14.8,April,Saturday,True,True
+2025-04-12,Staten Island,24,39.0,42.3,35.0,14.8,April,Saturday,True,True
+2025-04-13,Bronx,522,48.4,57.3,39.1,0.0,April,Sunday,True,False
+2025-04-13,Brooklyn,588,48.4,57.3,39.1,0.0,April,Sunday,True,False
+2025-04-13,Manhattan,546,48.4,57.3,39.1,0.0,April,Sunday,True,False
+2025-04-13,Queens,633,48.4,57.3,39.1,0.0,April,Sunday,True,False
+2025-04-13,Staten Island,57,48.4,57.3,39.1,0.0,April,Sunday,True,False
+2025-04-14,Bronx,370,51.3,61.4,40.9,0.0,April,Monday,False,False
+2025-04-14,Brooklyn,475,51.3,61.4,40.9,0.0,April,Monday,False,False
+2025-04-14,Manhattan,467,51.3,61.4,40.9,0.0,April,Monday,False,False
+2025-04-14,Queens,370,51.3,61.4,40.9,0.0,April,Monday,False,False
+2025-04-14,Staten Island,52,51.3,61.4,40.9,0.0,April,Monday,False,False
+2025-04-15,Bronx,303,55.8,66.1,44.8,1.4,April,Tuesday,False,True
+2025-04-15,Brooklyn,391,55.8,66.1,44.8,1.4,April,Tuesday,False,True
+2025-04-15,Manhattan,451,55.8,66.1,44.8,1.4,April,Tuesday,False,True
+2025-04-15,Queens,297,55.8,66.1,44.8,1.4,April,Tuesday,False,True
+2025-04-15,Staten Island,38,55.8,66.1,44.8,1.4,April,Tuesday,False,True
+2025-04-16,Bronx,270,45.7,50.5,41.5,0.0,April,Wednesday,False,False
+2025-04-16,Brooklyn,367,45.7,50.5,41.5,0.0,April,Wednesday,False,False
+2025-04-16,Manhattan,317,45.7,50.5,41.5,0.0,April,Wednesday,False,False
+2025-04-16,Queens,284,45.7,50.5,41.5,0.0,April,Wednesday,False,False
+2025-04-16,Staten Island,37,45.7,50.5,41.5,0.0,April,Wednesday,False,False
+2025-04-17,Bronx,344,48.9,60.2,38.1,0.0,April,Thursday,False,False
+2025-04-17,Brooklyn,543,48.9,60.2,38.1,0.0,April,Thursday,False,False
+2025-04-17,Manhattan,517,48.9,60.2,38.1,0.0,April,Thursday,False,False
+2025-04-17,Queens,385,48.9,60.2,38.1,0.0,April,Thursday,False,False
+2025-04-17,Staten Island,51,48.9,60.2,38.1,0.0,April,Thursday,False,False
+2025-04-18,Bronx,1404,54.1,65.2,39.2,0.0,April,Friday,False,False
+2025-04-18,Brooklyn,542,54.1,65.2,39.2,0.0,April,Friday,False,False
+2025-04-18,Manhattan,622,54.1,65.2,39.2,0.0,April,Friday,False,False
+2025-04-18,Queens,319,54.1,65.2,39.2,0.0,April,Friday,False,False
+2025-04-18,Staten Island,58,54.1,65.2,39.2,0.0,April,Friday,False,False
+2025-04-19,Bronx,1328,70.3,80.8,60.2,0.1,April,Saturday,True,True
+2025-04-19,Brooklyn,1041,70.3,80.8,60.2,0.1,April,Saturday,True,True
+2025-04-19,Manhattan,1035,70.3,80.8,60.2,0.1,April,Saturday,True,True
+2025-04-19,Queens,673,70.3,80.8,60.2,0.1,April,Saturday,True,True
+2025-04-19,Staten Island,87,70.3,80.8,60.2,0.1,April,Saturday,True,True
+2025-04-20,Bronx,845,60.0,69.8,49.6,0.0,April,Sunday,True,False
+2025-04-20,Brooklyn,910,60.0,69.8,49.6,0.0,April,Sunday,True,False
+2025-04-20,Manhattan,827,60.0,69.8,49.6,0.0,April,Sunday,True,False
+2025-04-20,Queens,1010,60.0,69.8,49.6,0.0,April,Sunday,True,False
+2025-04-20,Staten Island,74,60.0,69.8,49.6,0.0,April,Sunday,True,False
+2025-04-21,Bronx,327,51.0,56.4,45.1,0.3,April,Monday,False,True
+2025-04-21,Brooklyn,390,51.0,56.4,45.1,0.3,April,Monday,False,True
+2025-04-21,Manhattan,487,51.0,56.4,45.1,0.3,April,Monday,False,True
+2025-04-21,Queens,263,51.0,56.4,45.1,0.3,April,Monday,False,True
+2025-04-21,Staten Island,37,51.0,56.4,45.1,0.3,April,Monday,False,True
+2025-04-22,Bronx,370,66.1,80.9,52.3,0.1,April,Tuesday,False,True
+2025-04-22,Brooklyn,535,66.1,80.9,52.3,0.1,April,Tuesday,False,True
+2025-04-22,Manhattan,584,66.1,80.9,52.3,0.1,April,Tuesday,False,True
+2025-04-22,Queens,345,66.1,80.9,52.3,0.1,April,Tuesday,False,True
+2025-04-22,Staten Island,50,66.1,80.9,52.3,0.1,April,Tuesday,False,True
+2025-04-23,Bronx,335,63.5,77.3,49.5,0.0,April,Wednesday,False,False
+2025-04-23,Brooklyn,564,63.5,77.3,49.5,0.0,April,Wednesday,False,False
+2025-04-23,Manhattan,590,63.5,77.3,49.5,0.0,April,Wednesday,False,False
+2025-04-23,Queens,266,63.5,77.3,49.5,0.0,April,Wednesday,False,False
+2025-04-23,Staten Island,31,63.5,77.3,49.5,0.0,April,Wednesday,False,False
+2025-04-24,Bronx,387,67.3,79.3,52.4,0.0,April,Thursday,False,False
+2025-04-24,Brooklyn,572,67.3,79.3,52.4,0.0,April,Thursday,False,False
+2025-04-24,Manhattan,602,67.3,79.3,52.4,0.0,April,Thursday,False,False
+2025-04-24,Queens,307,67.3,79.3,52.4,0.0,April,Thursday,False,False
+2025-04-24,Staten Island,48,67.3,79.3,52.4,0.0,April,Thursday,False,False
+2025-04-25,Bronx,487,66.6,77.3,57.8,0.0,April,Friday,False,False
+2025-04-25,Brooklyn,716,66.6,77.3,57.8,0.0,April,Friday,False,False
+2025-04-25,Manhattan,727,66.6,77.3,57.8,0.0,April,Friday,False,False
+2025-04-25,Queens,485,66.6,77.3,57.8,0.0,April,Friday,False,False
+2025-04-25,Staten Island,54,66.6,77.3,57.8,0.0,April,Friday,False,False
+2025-04-26,Bronx,517,64.9,72.1,50.8,13.2,April,Saturday,True,True
+2025-04-26,Brooklyn,749,64.9,72.1,50.8,13.2,April,Saturday,True,True
+2025-04-26,Manhattan,710,64.9,72.1,50.8,13.2,April,Saturday,True,True
+2025-04-26,Queens,558,64.9,72.1,50.8,13.2,April,Saturday,True,True
+2025-04-26,Staten Island,65,64.9,72.1,50.8,13.2,April,Saturday,True,True
+2025-04-27,Bronx,601,53.2,57.7,47.0,0.0,April,Sunday,True,False
+2025-04-27,Brooklyn,663,53.2,57.7,47.0,0.0,April,Sunday,True,False
+2025-04-27,Manhattan,611,53.2,57.7,47.0,0.0,April,Sunday,True,False
+2025-04-27,Queens,845,53.2,57.7,47.0,0.0,April,Sunday,True,False
+2025-04-27,Staten Island,70,53.2,57.7,47.0,0.0,April,Sunday,True,False
+2025-04-28,Bronx,461,61.1,72.8,48.4,0.0,April,Monday,False,False
+2025-04-28,Brooklyn,558,61.1,72.8,48.4,0.0,April,Monday,False,False
+2025-04-28,Manhattan,564,61.1,72.8,48.4,0.0,April,Monday,False,False
+2025-04-28,Queens,575,61.1,72.8,48.4,0.0,April,Monday,False,False
+2025-04-28,Staten Island,34,61.1,72.8,48.4,0.0,April,Monday,False,False
+2025-04-29,Bronx,389,67.6,80.9,51.9,0.0,April,Tuesday,False,False
+2025-04-29,Brooklyn,571,67.6,80.9,51.9,0.0,April,Tuesday,False,False
+2025-04-29,Manhattan,475,67.6,80.9,51.9,0.0,April,Tuesday,False,False
+2025-04-29,Queens,304,67.6,80.9,51.9,0.0,April,Tuesday,False,False
+2025-04-29,Staten Island,58,67.6,80.9,51.9,0.0,April,Tuesday,False,False
+2025-04-30,Bronx,374,68.3,73.0,57.5,0.0,April,Wednesday,False,False
+2025-04-30,Brooklyn,565,68.3,73.0,57.5,0.0,April,Wednesday,False,False
+2025-04-30,Manhattan,615,68.3,73.0,57.5,0.0,April,Wednesday,False,False
+2025-04-30,Queens,336,68.3,73.0,57.5,0.0,April,Wednesday,False,False
+2025-04-30,Staten Island,38,68.3,73.0,57.5,0.0,April,Wednesday,False,False
+2025-05-01,Bronx,368,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-01,Brooklyn,565,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-01,Manhattan,584,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-01,Queens,309,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-01,Staten Island,52,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-01,Unspecified,1,60.2,70.3,50.4,0.0,May,Thursday,False,False
+2025-05-02,Bronx,693,72.0,86.3,57.5,0.0,May,Friday,False,False
+2025-05-02,Brooklyn,763,72.0,86.3,57.5,0.0,May,Friday,False,False
+2025-05-02,Manhattan,732,72.0,86.3,57.5,0.0,May,Friday,False,False
+2025-05-02,Queens,449,72.0,86.3,57.5,0.0,May,Friday,False,False
+2025-05-02,Staten Island,78,72.0,86.3,57.5,0.0,May,Friday,False,False
+2025-05-03,Bronx,932,72.5,84.7,64.9,9.1,May,Saturday,True,True
+2025-05-03,Brooklyn,987,72.5,84.7,64.9,9.1,May,Saturday,True,True
+2025-05-03,Manhattan,974,72.5,84.7,64.9,9.1,May,Saturday,True,True
+2025-05-03,Queens,801,72.5,84.7,64.9,9.1,May,Saturday,True,True
+2025-05-03,Staten Island,90,72.5,84.7,64.9,9.1,May,Saturday,True,True
+2025-05-04,Bronx,594,63.7,70.4,59.5,13.2,May,Sunday,True,True
+2025-05-04,Brooklyn,797,63.7,70.4,59.5,13.2,May,Sunday,True,True
+2025-05-04,Manhattan,540,63.7,70.4,59.5,13.2,May,Sunday,True,True
+2025-05-04,Queens,798,63.7,70.4,59.5,13.2,May,Sunday,True,True
+2025-05-04,Staten Island,47,63.7,70.4,59.5,13.2,May,Sunday,True,True
+2025-05-05,Bronx,276,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-05,Brooklyn,455,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-05,Manhattan,344,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-05,Queens,252,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-05,Staten Island,33,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-05,Unspecified,1,61.0,68.5,57.2,13.4,May,Monday,False,True
+2025-05-06,Bronx,279,61.3,66.4,57.2,20.6,May,Tuesday,False,True
+2025-05-06,Brooklyn,404,61.3,66.4,57.2,20.6,May,Tuesday,False,True
+2025-05-06,Manhattan,353,61.3,66.4,57.2,20.6,May,Tuesday,False,True
+2025-05-06,Queens,247,61.3,66.4,57.2,20.6,May,Tuesday,False,True
+2025-05-06,Staten Island,30,61.3,66.4,57.2,20.6,May,Tuesday,False,True
+2025-05-07,Bronx,420,64.2,72.6,56.9,0.3,May,Wednesday,False,True
+2025-05-07,Brooklyn,640,64.2,72.6,56.9,0.3,May,Wednesday,False,True
+2025-05-07,Manhattan,541,64.2,72.6,56.9,0.3,May,Wednesday,False,True
+2025-05-07,Queens,326,64.2,72.6,56.9,0.3,May,Wednesday,False,True
+2025-05-07,Staten Island,47,64.2,72.6,56.9,0.3,May,Wednesday,False,True
+2025-05-08,Bronx,365,65.2,75.7,56.3,0.4,May,Thursday,False,True
+2025-05-08,Brooklyn,590,65.2,75.7,56.3,0.4,May,Thursday,False,True
+2025-05-08,Manhattan,478,65.2,75.7,56.3,0.4,May,Thursday,False,True
+2025-05-08,Queens,416,65.2,75.7,56.3,0.4,May,Thursday,False,True
+2025-05-08,Staten Island,40,65.2,75.7,56.3,0.4,May,Thursday,False,True
+2025-05-09,Bronx,294,57.4,62.5,52.1,14.6,May,Friday,False,True
+2025-05-09,Brooklyn,477,57.4,62.5,52.1,14.6,May,Friday,False,True
+2025-05-09,Manhattan,392,57.4,62.5,52.1,14.6,May,Friday,False,True
+2025-05-09,Queens,342,57.4,62.5,52.1,14.6,May,Friday,False,True
+2025-05-09,Staten Island,61,57.4,62.5,52.1,14.6,May,Friday,False,True
+2025-05-10,Bronx,919,59.4,69.2,50.2,0.0,May,Saturday,True,False
+2025-05-10,Brooklyn,1147,59.4,69.2,50.2,0.0,May,Saturday,True,False
+2025-05-10,Manhattan,1099,59.4,69.2,50.2,0.0,May,Saturday,True,False
+2025-05-10,Queens,909,59.4,69.2,50.2,0.0,May,Saturday,True,False
+2025-05-10,Staten Island,107,59.4,69.2,50.2,0.0,May,Saturday,True,False
+2025-05-11,Bronx,1311,64.0,74.2,52.0,0.0,May,Sunday,True,False
+2025-05-11,Brooklyn,1193,64.0,74.2,52.0,0.0,May,Sunday,True,False
+2025-05-11,Manhattan,967,64.0,74.2,52.0,0.0,May,Sunday,True,False
+2025-05-11,Queens,1575,64.0,74.2,52.0,0.0,May,Sunday,True,False
+2025-05-11,Staten Island,125,64.0,74.2,52.0,0.0,May,Sunday,True,False
+2025-05-12,Bronx,434,61.3,68.6,51.4,0.0,May,Monday,False,False
+2025-05-12,Brooklyn,602,61.3,68.6,51.4,0.0,May,Monday,False,False
+2025-05-12,Manhattan,509,61.3,68.6,51.4,0.0,May,Monday,False,False
+2025-05-12,Queens,575,61.3,68.6,51.4,0.0,May,Monday,False,False
+2025-05-12,Staten Island,61,61.3,68.6,51.4,0.0,May,Monday,False,False
+2025-05-13,Bronx,241,63.1,68.8,58.5,4.4,May,Tuesday,False,True
+2025-05-13,Brooklyn,392,63.1,68.8,58.5,4.4,May,Tuesday,False,True
+2025-05-13,Manhattan,397,63.1,68.8,58.5,4.4,May,Tuesday,False,True
+2025-05-13,Queens,232,63.1,68.8,58.5,4.4,May,Tuesday,False,True
+2025-05-13,Staten Island,25,63.1,68.8,58.5,4.4,May,Tuesday,False,True
+2025-05-14,Bronx,264,61.5,66.8,58.9,26.0,May,Wednesday,False,True
+2025-05-14,Brooklyn,337,61.5,66.8,58.9,26.0,May,Wednesday,False,True
+2025-05-14,Manhattan,322,61.5,66.8,58.9,26.0,May,Wednesday,False,True
+2025-05-14,Queens,224,61.5,66.8,58.9,26.0,May,Wednesday,False,True
+2025-05-14,Staten Island,30,61.5,66.8,58.9,26.0,May,Wednesday,False,True
+2025-05-15,Bronx,356,65.2,73.3,59.7,4.1,May,Thursday,False,True
+2025-05-15,Brooklyn,669,65.2,73.3,59.7,4.1,May,Thursday,False,True
+2025-05-15,Manhattan,501,65.2,73.3,59.7,4.1,May,Thursday,False,True
+2025-05-15,Queens,366,65.2,73.3,59.7,4.1,May,Thursday,False,True
+2025-05-15,Staten Island,75,65.2,73.3,59.7,4.1,May,Thursday,False,True
+2025-05-16,Bronx,487,64.7,72.3,59.4,0.9,May,Friday,False,True
+2025-05-16,Brooklyn,671,64.7,72.3,59.4,0.9,May,Friday,False,True
+2025-05-16,Manhattan,649,64.7,72.3,59.4,0.9,May,Friday,False,True
+2025-05-16,Queens,433,64.7,72.3,59.4,0.9,May,Friday,False,True
+2025-05-16,Staten Island,57,64.7,72.3,59.4,0.9,May,Friday,False,True
+2025-05-17,Bronx,1058,71.3,80.2,63.1,2.5,May,Saturday,True,True
+2025-05-17,Brooklyn,1077,71.3,80.2,63.1,2.5,May,Saturday,True,True
+2025-05-17,Manhattan,1038,71.3,80.2,63.1,2.5,May,Saturday,True,True
+2025-05-17,Queens,876,71.3,80.2,63.1,2.5,May,Saturday,True,True
+2025-05-17,Staten Island,110,71.3,80.2,63.1,2.5,May,Saturday,True,True
+2025-05-18,Bronx,1070,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-18,Brooklyn,1036,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-18,Manhattan,772,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-18,Queens,1136,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-18,Staten Island,66,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-18,Unspecified,1,66.1,73.7,58.8,0.5,May,Sunday,True,True
+2025-05-19,Bronx,339,60.3,68.2,51.1,0.0,May,Monday,False,False
+2025-05-19,Brooklyn,531,60.3,68.2,51.1,0.0,May,Monday,False,False
+2025-05-19,Manhattan,412,60.3,68.2,51.1,0.0,May,Monday,False,False
+2025-05-19,Queens,353,60.3,68.2,51.1,0.0,May,Monday,False,False
+2025-05-19,Staten Island,51,60.3,68.2,51.1,0.0,May,Monday,False,False
+2025-05-20,Bronx,338,57.1,65.5,47.5,0.0,May,Tuesday,False,False
+2025-05-20,Brooklyn,514,57.1,65.5,47.5,0.0,May,Tuesday,False,False
+2025-05-20,Manhattan,478,57.1,65.5,47.5,0.0,May,Tuesday,False,False
+2025-05-20,Queens,328,57.1,65.5,47.5,0.0,May,Tuesday,False,False
+2025-05-20,Staten Island,59,57.1,65.5,47.5,0.0,May,Tuesday,False,False
+2025-05-21,Bronx,331,53.7,57.2,49.0,4.1,May,Wednesday,False,True
+2025-05-21,Brooklyn,367,53.7,57.2,49.0,4.1,May,Wednesday,False,True
+2025-05-21,Manhattan,357,53.7,57.2,49.0,4.1,May,Wednesday,False,True
+2025-05-21,Queens,229,53.7,57.2,49.0,4.1,May,Wednesday,False,True
+2025-05-21,Staten Island,31,53.7,57.2,49.0,4.1,May,Wednesday,False,True
+2025-05-22,Bronx,251,50.9,54.6,48.0,22.7,May,Thursday,False,True
+2025-05-22,Brooklyn,321,50.9,54.6,48.0,22.7,May,Thursday,False,True
+2025-05-22,Manhattan,348,50.9,54.6,48.0,22.7,May,Thursday,False,True
+2025-05-22,Queens,228,50.9,54.6,48.0,22.7,May,Thursday,False,True
+2025-05-22,Staten Island,25,50.9,54.6,48.0,22.7,May,Thursday,False,True
+2025-05-23,Bronx,362,53.7,62.3,47.7,3.2,May,Friday,False,True
+2025-05-23,Brooklyn,549,53.7,62.3,47.7,3.2,May,Friday,False,True
+2025-05-23,Manhattan,459,53.7,62.3,47.7,3.2,May,Friday,False,True
+2025-05-23,Queens,344,53.7,62.3,47.7,3.2,May,Friday,False,True
+2025-05-23,Staten Island,68,53.7,62.3,47.7,3.2,May,Friday,False,True
+2025-05-24,Bronx,714,55.9,62.8,47.2,0.5,May,Saturday,True,True
+2025-05-24,Brooklyn,906,55.9,62.8,47.2,0.5,May,Saturday,True,True
+2025-05-24,Manhattan,731,55.9,62.8,47.2,0.5,May,Saturday,True,True
+2025-05-24,Queens,692,55.9,62.8,47.2,0.5,May,Saturday,True,True
+2025-05-24,Staten Island,123,55.9,62.8,47.2,0.5,May,Saturday,True,True
+2025-05-25,Bronx,992,59.0,66.7,50.5,0.0,May,Sunday,True,False
+2025-05-25,Brooklyn,1069,59.0,66.7,50.5,0.0,May,Sunday,True,False
+2025-05-25,Manhattan,838,59.0,66.7,50.5,0.0,May,Sunday,True,False
+2025-05-25,Queens,899,59.0,66.7,50.5,0.0,May,Sunday,True,False
+2025-05-25,Staten Island,126,59.0,66.7,50.5,0.0,May,Sunday,True,False
+2025-05-26,Bronx,893,62.2,72.1,50.7,0.0,May,Monday,False,False
+2025-05-26,Brooklyn,1219,62.2,72.1,50.7,0.0,May,Monday,False,False
+2025-05-26,Manhattan,831,62.2,72.1,50.7,0.0,May,Monday,False,False
+2025-05-26,Queens,828,62.2,72.1,50.7,0.0,May,Monday,False,False
+2025-05-26,Staten Island,88,62.2,72.1,50.7,0.0,May,Monday,False,False
+2025-05-27,Bronx,398,65.7,78.1,53.1,0.0,May,Tuesday,False,False
+2025-05-27,Brooklyn,604,65.7,78.1,53.1,0.0,May,Tuesday,False,False
+2025-05-27,Manhattan,596,65.7,78.1,53.1,0.0,May,Tuesday,False,False
+2025-05-27,Queens,328,65.7,78.1,53.1,0.0,May,Tuesday,False,False
+2025-05-27,Staten Island,38,65.7,78.1,53.1,0.0,May,Tuesday,False,False
+2025-05-28,Bronx,261,59.8,66.4,54.4,10.9,May,Wednesday,False,True
+2025-05-28,Brooklyn,444,59.8,66.4,54.4,10.9,May,Wednesday,False,True
+2025-05-28,Manhattan,406,59.8,66.4,54.4,10.9,May,Wednesday,False,True
+2025-05-28,Queens,235,59.8,66.4,54.4,10.9,May,Wednesday,False,True
+2025-05-28,Staten Island,39,59.8,66.4,54.4,10.9,May,Wednesday,False,True
+2025-05-29,Bronx,379,63.3,71.0,55.0,2.6,May,Thursday,False,True
+2025-05-29,Brooklyn,536,63.3,71.0,55.0,2.6,May,Thursday,False,True
+2025-05-29,Manhattan,497,63.3,71.0,55.0,2.6,May,Thursday,False,True
+2025-05-29,Queens,331,63.3,71.0,55.0,2.6,May,Thursday,False,True
+2025-05-29,Staten Island,59,63.3,71.0,55.0,2.6,May,Thursday,False,True
+2025-05-30,Bronx,430,66.3,74.2,59.7,9.6,May,Friday,False,True
+2025-05-30,Brooklyn,678,66.3,74.2,59.7,9.6,May,Friday,False,True
+2025-05-30,Manhattan,578,66.3,74.2,59.7,9.6,May,Friday,False,True
+2025-05-30,Queens,432,66.3,74.2,59.7,9.6,May,Friday,False,True
+2025-05-30,Staten Island,60,66.3,74.2,59.7,9.6,May,Friday,False,True
+2025-05-31,Bronx,558,60.8,67.2,51.9,37.5,May,Saturday,True,True
+2025-05-31,Brooklyn,808,60.8,67.2,51.9,37.5,May,Saturday,True,True
+2025-05-31,Manhattan,700,60.8,67.2,51.9,37.5,May,Saturday,True,True
+2025-05-31,Queens,673,60.8,67.2,51.9,37.5,May,Saturday,True,True
+2025-05-31,Staten Island,95,60.8,67.2,51.9,37.5,May,Saturday,True,True
+2025-06-01,Bronx,763,58.0,65.8,49.2,0.0,June,Sunday,True,False
+2025-06-01,Brooklyn,980,58.0,65.8,49.2,0.0,June,Sunday,True,False
+2025-06-01,Manhattan,858,58.0,65.8,49.2,0.0,June,Sunday,True,False
+2025-06-01,Queens,968,58.0,65.8,49.2,0.0,June,Sunday,True,False
+2025-06-01,Staten Island,70,58.0,65.8,49.2,0.0,June,Sunday,True,False
+2025-06-02,Bronx,421,61.2,71.0,49.6,0.0,June,Monday,False,False
+2025-06-02,Brooklyn,634,61.2,71.0,49.6,0.0,June,Monday,False,False
+2025-06-02,Manhattan,515,61.2,71.0,49.6,0.0,June,Monday,False,False
+2025-06-02,Queens,407,61.2,71.0,49.6,0.0,June,Monday,False,False
+2025-06-02,Staten Island,62,61.2,71.0,49.6,0.0,June,Monday,False,False
+2025-06-03,Bronx,414,67.0,80.2,52.3,0.0,June,Tuesday,False,False
+2025-06-03,Brooklyn,567,67.0,80.2,52.3,0.0,June,Tuesday,False,False
+2025-06-03,Manhattan,534,67.0,80.2,52.3,0.0,June,Tuesday,False,False
+2025-06-03,Queens,323,67.0,80.2,52.3,0.0,June,Tuesday,False,False
+2025-06-03,Staten Island,51,67.0,80.2,52.3,0.0,June,Tuesday,False,False
+2025-06-04,Bronx,426,72.8,85.6,58.0,0.0,June,Wednesday,False,False
+2025-06-04,Brooklyn,606,72.8,85.6,58.0,0.0,June,Wednesday,False,False
+2025-06-04,Manhattan,569,72.8,85.6,58.0,0.0,June,Wednesday,False,False
+2025-06-04,Queens,344,72.8,85.6,58.0,0.0,June,Wednesday,False,False
+2025-06-04,Staten Island,67,72.8,85.6,58.0,0.0,June,Wednesday,False,False
+2025-06-05,Bronx,564,81.5,95.1,68.4,0.0,June,Thursday,False,False
+2025-06-05,Brooklyn,724,81.5,95.1,68.4,0.0,June,Thursday,False,False
+2025-06-05,Manhattan,596,81.5,95.1,68.4,0.0,June,Thursday,False,False
+2025-06-05,Queens,447,81.5,95.1,68.4,0.0,June,Thursday,False,False
+2025-06-05,Staten Island,43,81.5,95.1,68.4,0.0,June,Thursday,False,False
+2025-06-06,Bronx,603,80.3,89.5,70.9,3.5,June,Friday,False,True
+2025-06-06,Brooklyn,687,80.3,89.5,70.9,3.5,June,Friday,False,True
+2025-06-06,Manhattan,660,80.3,89.5,70.9,3.5,June,Friday,False,True
+2025-06-06,Queens,581,80.3,89.5,70.9,3.5,June,Friday,False,True
+2025-06-06,Staten Island,78,80.3,89.5,70.9,3.5,June,Friday,False,True
+2025-06-07,Bronx,649,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-07,Brooklyn,960,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-07,Manhattan,992,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-07,Queens,684,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-07,Staten Island,110,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-07,Unspecified,1,74.0,80.2,67.0,3.6,June,Saturday,True,True
+2025-06-08,Bronx,764,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-08,Brooklyn,976,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-08,Manhattan,776,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-08,Queens,786,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-08,Staten Island,65,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-08,Unspecified,1,67.5,75.6,61.2,2.2,June,Sunday,True,True
+2025-06-09,Bronx,316,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-09,Brooklyn,460,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-09,Manhattan,452,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-09,Queens,326,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-09,Staten Island,42,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-09,Unspecified,1,64.6,70.6,59.4,2.6,June,Monday,False,True
+2025-06-10,Bronx,299,69.0,78.2,62.8,17.5,June,Tuesday,False,True
+2025-06-10,Brooklyn,467,69.0,78.2,62.8,17.5,June,Tuesday,False,True
+2025-06-10,Manhattan,484,69.0,78.2,62.8,17.5,June,Tuesday,False,True
+2025-06-10,Queens,294,69.0,78.2,62.8,17.5,June,Tuesday,False,True
+2025-06-10,Staten Island,43,69.0,78.2,62.8,17.5,June,Tuesday,False,True
+2025-06-11,Bronx,406,74.7,84.2,62.4,0.0,June,Wednesday,False,False
+2025-06-11,Brooklyn,611,74.7,84.2,62.4,0.0,June,Wednesday,False,False
+2025-06-11,Manhattan,530,74.7,84.2,62.4,0.0,June,Wednesday,False,False
+2025-06-11,Queens,407,74.7,84.2,62.4,0.0,June,Wednesday,False,False
+2025-06-11,Staten Island,47,74.7,84.2,62.4,0.0,June,Wednesday,False,False
+2025-06-12,Bronx,541,80.8,92.9,67.6,0.3,June,Thursday,False,True
+2025-06-12,Brooklyn,619,80.8,92.9,67.6,0.3,June,Thursday,False,True
+2025-06-12,Manhattan,511,80.8,92.9,67.6,0.3,June,Thursday,False,True
+2025-06-12,Queens,379,80.8,92.9,67.6,0.3,June,Thursday,False,True
+2025-06-12,Staten Island,55,80.8,92.9,67.6,0.3,June,Thursday,False,True
+2025-06-13,Bronx,622,75.4,85.8,68.4,0.0,June,Friday,False,False
+2025-06-13,Brooklyn,723,75.4,85.8,68.4,0.0,June,Friday,False,False
+2025-06-13,Manhattan,656,75.4,85.8,68.4,0.0,June,Friday,False,False
+2025-06-13,Queens,481,75.4,85.8,68.4,0.0,June,Friday,False,False
+2025-06-13,Staten Island,89,75.4,85.8,68.4,0.0,June,Friday,False,False
+2025-06-14,Bronx,617,64.8,69.0,60.4,5.3,June,Saturday,True,True
+2025-06-14,Brooklyn,818,64.8,69.0,60.4,5.3,June,Saturday,True,True
+2025-06-14,Manhattan,687,64.8,69.0,60.4,5.3,June,Saturday,True,True
+2025-06-14,Queens,728,64.8,69.0,60.4,5.3,June,Saturday,True,True
+2025-06-14,Staten Island,122,64.8,69.0,60.4,5.3,June,Saturday,True,True
+2025-06-15,Bronx,862,62.6,67.4,59.3,5.4,June,Sunday,True,True
+2025-06-15,Brooklyn,929,62.6,67.4,59.3,5.4,June,Sunday,True,True
+2025-06-15,Manhattan,769,62.6,67.4,59.3,5.4,June,Sunday,True,True
+2025-06-15,Queens,1018,62.6,67.4,59.3,5.4,June,Sunday,True,True
+2025-06-15,Staten Island,93,62.6,67.4,59.3,5.4,June,Sunday,True,True
+2025-06-16,Bronx,388,64.4,68.0,60.3,4.3,June,Monday,False,True
+2025-06-16,Brooklyn,456,64.4,68.0,60.3,4.3,June,Monday,False,True
+2025-06-16,Manhattan,466,64.4,68.0,60.3,4.3,June,Monday,False,True
+2025-06-16,Queens,341,64.4,68.0,60.3,4.3,June,Monday,False,True
+2025-06-16,Staten Island,58,64.4,68.0,60.3,4.3,June,Monday,False,True
+2025-06-17,Bronx,313,66.3,70.4,62.8,4.0,June,Tuesday,False,True
+2025-06-17,Brooklyn,498,66.3,70.4,62.8,4.0,June,Tuesday,False,True
+2025-06-17,Manhattan,386,66.3,70.4,62.8,4.0,June,Tuesday,False,True
+2025-06-17,Queens,237,66.3,70.4,62.8,4.0,June,Tuesday,False,True
+2025-06-17,Staten Island,28,66.3,70.4,62.8,4.0,June,Tuesday,False,True
+2025-06-18,Bronx,377,71.8,83.5,64.8,11.5,June,Wednesday,False,True
+2025-06-18,Brooklyn,528,71.8,83.5,64.8,11.5,June,Wednesday,False,True
+2025-06-18,Manhattan,576,71.8,83.5,64.8,11.5,June,Wednesday,False,True
+2025-06-18,Queens,309,71.8,83.5,64.8,11.5,June,Wednesday,False,True
+2025-06-18,Staten Island,51,71.8,83.5,64.8,11.5,June,Wednesday,False,True
+2025-06-19,Bronx,354,78.6,88.5,71.7,4.7,June,Thursday,False,True
+2025-06-19,Brooklyn,502,78.6,88.5,71.7,4.7,June,Thursday,False,True
+2025-06-19,Manhattan,549,78.6,88.5,71.7,4.7,June,Thursday,False,True
+2025-06-19,Queens,289,78.6,88.5,71.7,4.7,June,Thursday,False,True
+2025-06-19,Staten Island,65,78.6,88.5,71.7,4.7,June,Thursday,False,True
+2025-06-20,Bronx,605,75.0,82.9,65.3,0.3,June,Friday,False,True
+2025-06-20,Brooklyn,652,75.0,82.9,65.3,0.3,June,Friday,False,True
+2025-06-20,Manhattan,647,75.0,82.9,65.3,0.3,June,Friday,False,True
+2025-06-20,Queens,403,75.0,82.9,65.3,0.3,June,Friday,False,True
+2025-06-20,Staten Island,57,75.0,82.9,65.3,0.3,June,Friday,False,True
+2025-06-21,Bronx,953,80.7,91.8,68.0,0.0,June,Saturday,True,False
+2025-06-21,Brooklyn,1231,80.7,91.8,68.0,0.0,June,Saturday,True,False
+2025-06-21,Manhattan,892,80.7,91.8,68.0,0.0,June,Saturday,True,False
+2025-06-21,Queens,870,80.7,91.8,68.0,0.0,June,Saturday,True,False
+2025-06-21,Staten Island,115,80.7,91.8,68.0,0.0,June,Saturday,True,False
+2025-06-22,Bronx,1139,84.3,93.4,75.6,0.3,June,Sunday,True,True
+2025-06-22,Brooklyn,821,84.3,93.4,75.6,0.3,June,Sunday,True,True
+2025-06-22,Manhattan,718,84.3,93.4,75.6,0.3,June,Sunday,True,True
+2025-06-22,Queens,879,84.3,93.4,75.6,0.3,June,Sunday,True,True
+2025-06-22,Staten Island,153,84.3,93.4,75.6,0.3,June,Sunday,True,True
+2025-06-23,Bronx,512,91.2,104.6,79.7,0.0,June,Monday,False,False
+2025-06-23,Brooklyn,408,91.2,104.6,79.7,0.0,June,Monday,False,False
+2025-06-23,Manhattan,390,91.2,104.6,79.7,0.0,June,Monday,False,False
+2025-06-23,Queens,402,91.2,104.6,79.7,0.0,June,Monday,False,False
+2025-06-23,Staten Island,36,91.2,104.6,79.7,0.0,June,Monday,False,False
+2025-06-24,Bronx,701,94.8,104.8,84.1,0.0,June,Tuesday,False,False
+2025-06-24,Brooklyn,365,94.8,104.8,84.1,0.0,June,Tuesday,False,False
+2025-06-24,Manhattan,335,94.8,104.8,84.1,0.0,June,Tuesday,False,False
+2025-06-24,Queens,309,94.8,104.8,84.1,0.0,June,Tuesday,False,False
+2025-06-24,Staten Island,36,94.8,104.8,84.1,0.0,June,Tuesday,False,False
+2025-06-25,Bronx,563,92.2,101.1,83.1,0.3,June,Wednesday,False,True
+2025-06-25,Brooklyn,392,92.2,101.1,83.1,0.3,June,Wednesday,False,True
+2025-06-25,Manhattan,400,92.2,101.1,83.1,0.3,June,Wednesday,False,True
+2025-06-25,Queens,226,92.2,101.1,83.1,0.3,June,Wednesday,False,True
+2025-06-25,Staten Island,35,92.2,101.1,83.1,0.3,June,Wednesday,False,True
+2025-06-26,Bronx,346,77.9,86.2,66.8,0.3,June,Thursday,False,True
+2025-06-26,Brooklyn,436,77.9,86.2,66.8,0.3,June,Thursday,False,True
+2025-06-26,Manhattan,450,77.9,86.2,66.8,0.3,June,Thursday,False,True
+2025-06-26,Queens,340,77.9,86.2,66.8,0.3,June,Thursday,False,True
+2025-06-26,Staten Island,59,77.9,86.2,66.8,0.3,June,Thursday,False,True
+2025-06-27,Bronx,400,68.3,73.4,64.1,7.4,June,Friday,False,True
+2025-06-27,Brooklyn,625,68.3,73.4,64.1,7.4,June,Friday,False,True
+2025-06-27,Manhattan,594,68.3,73.4,64.1,7.4,June,Friday,False,True
+2025-06-27,Queens,451,68.3,73.4,64.1,7.4,June,Friday,False,True
+2025-06-27,Staten Island,70,68.3,73.4,64.1,7.4,June,Friday,False,True
+2025-06-28,Bronx,774,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-28,Brooklyn,1044,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-28,Manhattan,793,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-28,Queens,772,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-28,Staten Island,110,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-28,Unspecified,1,76.3,87.0,65.5,0.7,June,Saturday,True,True
+2025-06-29,Bronx,1012,83.2,91.6,73.7,0.0,June,Sunday,True,False
+2025-06-29,Brooklyn,848,83.2,91.6,73.7,0.0,June,Sunday,True,False
+2025-06-29,Manhattan,741,83.2,91.6,73.7,0.0,June,Sunday,True,False
+2025-06-29,Queens,816,83.2,91.6,73.7,0.0,June,Sunday,True,False
+2025-06-29,Staten Island,71,83.2,91.6,73.7,0.0,June,Sunday,True,False
+2025-06-30,Bronx,479,83.4,95.1,72.8,0.7,June,Monday,False,True
+2025-06-30,Brooklyn,439,83.4,95.1,72.8,0.7,June,Monday,False,True
+2025-06-30,Manhattan,393,83.4,95.1,72.8,0.7,June,Monday,False,True
+2025-06-30,Queens,320,83.4,95.1,72.8,0.7,June,Monday,False,True
+2025-06-30,Staten Island,55,83.4,95.1,72.8,0.7,June,Monday,False,True
+2025-07-01,Bronx,240,80.9,91.1,73.8,8.7,July,Tuesday,False,True
+2025-07-01,Brooklyn,318,80.9,91.1,73.8,8.7,July,Tuesday,False,True
+2025-07-01,Manhattan,317,80.9,91.1,73.8,8.7,July,Tuesday,False,True
+2025-07-01,Queens,238,80.9,91.1,73.8,8.7,July,Tuesday,False,True
+2025-07-01,Staten Island,28,80.9,91.1,73.8,8.7,July,Tuesday,False,True
+2025-07-02,Bronx,367,77.8,85.5,73.0,2.2,July,Wednesday,False,True
+2025-07-02,Brooklyn,377,77.8,85.5,73.0,2.2,July,Wednesday,False,True
+2025-07-02,Manhattan,371,77.8,85.5,73.0,2.2,July,Wednesday,False,True
+2025-07-02,Queens,302,77.8,85.5,73.0,2.2,July,Wednesday,False,True
+2025-07-02,Staten Island,40,77.8,85.5,73.0,2.2,July,Wednesday,False,True
+2025-07-03,Bronx,333,78.4,88.6,69.7,0.2,July,Thursday,False,True
+2025-07-03,Brooklyn,483,78.4,88.6,69.7,0.2,July,Thursday,False,True
+2025-07-03,Manhattan,460,78.4,88.6,69.7,0.2,July,Thursday,False,True
+2025-07-03,Queens,397,78.4,88.6,69.7,0.2,July,Thursday,False,True
+2025-07-03,Staten Island,60,78.4,88.6,69.7,0.2,July,Thursday,False,True
+2025-07-04,Bronx,1010,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-04,Brooklyn,871,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-04,Manhattan,570,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-04,Queens,715,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-04,Staten Island,142,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-04,Unspecified,5,75.1,82.9,65.0,0.0,July,Friday,False,False
+2025-07-05,Bronx,1388,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-05,Brooklyn,1049,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-05,Manhattan,785,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-05,Queens,845,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-05,Staten Island,113,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-05,Unspecified,1,78.7,90.4,66.3,0.0,July,Saturday,True,False
+2025-07-06,Bronx,1020,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-06,Brooklyn,733,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-06,Manhattan,632,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-06,Queens,634,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-06,Staten Island,81,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-06,Unspecified,1,82.8,94.2,70.9,0.0,July,Sunday,True,False
+2025-07-07,Bronx,327,81.3,89.1,75.5,4.1,July,Monday,False,True
+2025-07-07,Brooklyn,333,81.3,89.1,75.5,4.1,July,Monday,False,True
+2025-07-07,Manhattan,284,81.3,89.1,75.5,4.1,July,Monday,False,True
+2025-07-07,Queens,301,81.3,89.1,75.5,4.1,July,Monday,False,True
+2025-07-07,Staten Island,39,81.3,89.1,75.5,4.1,July,Monday,False,True
+2025-07-08,Bronx,283,82.9,99.5,74.5,15.6,July,Tuesday,False,True
+2025-07-08,Brooklyn,356,82.9,99.5,74.5,15.6,July,Tuesday,False,True
+2025-07-08,Manhattan,289,82.9,99.5,74.5,15.6,July,Tuesday,False,True
+2025-07-08,Queens,172,82.9,99.5,74.5,15.6,July,Tuesday,False,True
+2025-07-08,Staten Island,27,82.9,99.5,74.5,15.6,July,Tuesday,False,True
+2025-07-09,Bronx,268,81.4,90.2,73.2,3.1,July,Wednesday,False,True
+2025-07-09,Brooklyn,389,81.4,90.2,73.2,3.1,July,Wednesday,False,True
+2025-07-09,Manhattan,285,81.4,90.2,73.2,3.1,July,Wednesday,False,True
+2025-07-09,Queens,213,81.4,90.2,73.2,3.1,July,Wednesday,False,True
+2025-07-09,Staten Island,24,81.4,90.2,73.2,3.1,July,Wednesday,False,True
+2025-07-10,Bronx,262,76.2,81.0,72.8,17.1,July,Thursday,False,True
+2025-07-10,Brooklyn,429,76.2,81.0,72.8,17.1,July,Thursday,False,True
+2025-07-10,Manhattan,331,76.2,81.0,72.8,17.1,July,Thursday,False,True
+2025-07-10,Queens,280,76.2,81.0,72.8,17.1,July,Thursday,False,True
+2025-07-10,Staten Island,37,76.2,81.0,72.8,17.1,July,Thursday,False,True
+2025-07-11,Bronx,518,77.2,84.4,70.8,0.2,July,Friday,False,True
+2025-07-11,Brooklyn,506,77.2,84.4,70.8,0.2,July,Friday,False,True
+2025-07-11,Manhattan,424,77.2,84.4,70.8,0.2,July,Friday,False,True
+2025-07-11,Queens,347,77.2,84.4,70.8,0.2,July,Friday,False,True
+2025-07-11,Staten Island,52,77.2,84.4,70.8,0.2,July,Friday,False,True
+2025-07-12,Bronx,914,77.9,87.3,72.7,0.2,July,Saturday,True,True
+2025-07-12,Brooklyn,865,77.9,87.3,72.7,0.2,July,Saturday,True,True
+2025-07-12,Manhattan,727,77.9,87.3,72.7,0.2,July,Saturday,True,True
+2025-07-12,Queens,642,77.9,87.3,72.7,0.2,July,Saturday,True,True
+2025-07-12,Staten Island,90,77.9,87.3,72.7,0.2,July,Saturday,True,True
+2025-07-13,Bronx,1042,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-13,Brooklyn,866,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-13,Manhattan,792,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-13,Queens,799,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-13,Staten Island,56,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-13,Unspecified,1,78.3,85.7,72.6,0.3,July,Sunday,True,True
+2025-07-14,Bronx,321,78.7,89.0,73.6,18.2,July,Monday,False,True
+2025-07-14,Brooklyn,295,78.7,89.0,73.6,18.2,July,Monday,False,True
+2025-07-14,Manhattan,308,78.7,89.0,73.6,18.2,July,Monday,False,True
+2025-07-14,Queens,247,78.7,89.0,73.6,18.2,July,Monday,False,True
+2025-07-14,Staten Island,27,78.7,89.0,73.6,18.2,July,Monday,False,True
+2025-07-15,Bronx,276,78.3,84.1,73.1,1.9,July,Tuesday,False,True
+2025-07-15,Brooklyn,345,78.3,84.1,73.1,1.9,July,Tuesday,False,True
+2025-07-15,Manhattan,260,78.3,84.1,73.1,1.9,July,Tuesday,False,True
+2025-07-15,Queens,200,78.3,84.1,73.1,1.9,July,Tuesday,False,True
+2025-07-15,Staten Island,27,78.3,84.1,73.1,1.9,July,Tuesday,False,True
+2025-07-16,Bronx,340,80.2,87.3,73.6,2.3,July,Wednesday,False,True
+2025-07-16,Brooklyn,414,80.2,87.3,73.6,2.3,July,Wednesday,False,True
+2025-07-16,Manhattan,383,80.2,87.3,73.6,2.3,July,Wednesday,False,True
+2025-07-16,Queens,233,80.2,87.3,73.6,2.3,July,Wednesday,False,True
+2025-07-16,Staten Island,28,80.2,87.3,73.6,2.3,July,Wednesday,False,True
+2025-07-17,Bronx,394,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-17,Brooklyn,406,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-17,Manhattan,367,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-17,Queens,265,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-17,Staten Island,37,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-17,Unspecified,1,82.9,92.3,74.7,1.8,July,Thursday,False,True
+2025-07-18,Bronx,516,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-18,Brooklyn,596,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-18,Manhattan,506,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-18,Queens,356,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-18,Staten Island,53,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-18,Unspecified,1,78.9,85.7,72.1,0.0,July,Friday,False,False
+2025-07-19,Bronx,843,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-19,Brooklyn,924,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-19,Manhattan,683,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-19,Queens,719,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-19,Staten Island,84,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-19,Unspecified,4,76.8,83.0,70.0,0.0,July,Saturday,True,False
+2025-07-20,Bronx,1131,82.4,93.4,72.0,4.1,July,Sunday,True,True
+2025-07-20,Brooklyn,813,82.4,93.4,72.0,4.1,July,Sunday,True,True
+2025-07-20,Manhattan,675,82.4,93.4,72.0,4.1,July,Sunday,True,True
+2025-07-20,Queens,761,82.4,93.4,72.0,4.1,July,Sunday,True,True
+2025-07-20,Staten Island,61,82.4,93.4,72.0,4.1,July,Sunday,True,True
+2025-07-21,Bronx,559,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-21,Brooklyn,464,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-21,Manhattan,452,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-21,Queens,354,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-21,Staten Island,44,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-21,Unspecified,1,80.2,89.3,70.7,0.0,July,Monday,False,False
+2025-07-22,Bronx,361,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-22,Brooklyn,452,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-22,Manhattan,400,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-22,Queens,378,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-22,Staten Island,33,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-22,Unspecified,1,74.7,82.7,67.4,0.0,July,Tuesday,False,False
+2025-07-23,Bronx,367,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-23,Brooklyn,492,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-23,Manhattan,330,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-23,Queens,401,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-23,Staten Island,39,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-23,Unspecified,1,75.8,83.9,67.3,0.0,July,Wednesday,False,False
+2025-07-24,Bronx,371,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-24,Brooklyn,439,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-24,Manhattan,368,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-24,Queens,424,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-24,Staten Island,46,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-24,Unspecified,3,79.6,88.1,67.9,0.0,July,Thursday,False,False
+2025-07-25,Bronx,485,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-25,Brooklyn,491,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-25,Manhattan,451,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-25,Queens,366,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-25,Staten Island,43,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-25,Unspecified,1,85.2,100.1,76.2,5.4,July,Friday,False,True
+2025-07-26,Bronx,996,79.3,87.3,73.9,0.0,July,Saturday,True,False
+2025-07-26,Brooklyn,990,79.3,87.3,73.9,0.0,July,Saturday,True,False
+2025-07-26,Manhattan,672,79.3,87.3,73.9,0.0,July,Saturday,True,False
+2025-07-26,Queens,821,79.3,87.3,73.9,0.0,July,Saturday,True,False
+2025-07-26,Staten Island,127,79.3,87.3,73.9,0.0,July,Saturday,True,False
+2025-07-27,Bronx,1448,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-27,Brooklyn,927,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-27,Manhattan,698,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-27,Queens,922,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-27,Staten Island,78,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-27,Unspecified,3,78.0,87.6,72.2,9.8,July,Sunday,True,True
+2025-07-28,Bronx,494,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-28,Brooklyn,394,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-28,Manhattan,326,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-28,Queens,357,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-28,Staten Island,31,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-28,Unspecified,1,85.6,95.5,74.6,0.0,July,Monday,False,False
+2025-07-29,Bronx,415,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-29,Brooklyn,423,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-29,Manhattan,344,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-29,Queens,270,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-29,Staten Island,39,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-29,Unspecified,1,90.1,103.1,76.7,0.0,July,Tuesday,False,False
+2025-07-30,Bronx,356,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-30,Brooklyn,344,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-30,Manhattan,247,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-30,Queens,265,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-30,Staten Island,29,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-30,Unspecified,1,87.4,99.5,80.2,8.4,July,Wednesday,False,True
+2025-07-31,Bronx,261,78.7,89.5,66.7,8.1,July,Thursday,False,True
+2025-07-31,Brooklyn,336,78.7,89.5,66.7,8.1,July,Thursday,False,True
+2025-07-31,Manhattan,235,78.7,89.5,66.7,8.1,July,Thursday,False,True
+2025-07-31,Queens,223,78.7,89.5,66.7,8.1,July,Thursday,False,True
+2025-07-31,Staten Island,28,78.7,89.5,66.7,8.1,July,Thursday,False,True
+2025-08-01,Bronx,453,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-01,Brooklyn,545,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-01,Manhattan,493,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-01,Queens,456,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-01,Staten Island,51,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-01,Unspecified,1,68.1,73.4,64.0,1.0,August,Friday,False,True
+2025-08-02,Bronx,1596,70.0,78.2,62.7,0.0,August,Saturday,True,False
+2025-08-02,Brooklyn,1049,70.0,78.2,62.7,0.0,August,Saturday,True,False
+2025-08-02,Manhattan,856,70.0,78.2,62.7,0.0,August,Saturday,True,False
+2025-08-02,Queens,904,70.0,78.2,62.7,0.0,August,Saturday,True,False
+2025-08-02,Staten Island,107,70.0,78.2,62.7,0.0,August,Saturday,True,False
+2025-08-03,Bronx,1199,72.0,82.6,61.7,0.0,August,Sunday,True,False
+2025-08-03,Brooklyn,960,72.0,82.6,61.7,0.0,August,Sunday,True,False
+2025-08-03,Manhattan,819,72.0,82.6,61.7,0.0,August,Sunday,True,False
+2025-08-03,Queens,1023,72.0,82.6,61.7,0.0,August,Sunday,True,False
+2025-08-03,Staten Island,77,72.0,82.6,61.7,0.0,August,Sunday,True,False
+2025-08-04,Bronx,418,76.3,91.7,62.6,0.0,August,Monday,False,False
+2025-08-04,Brooklyn,516,76.3,91.7,62.6,0.0,August,Monday,False,False
+2025-08-04,Manhattan,464,76.3,91.7,62.6,0.0,August,Monday,False,False
+2025-08-04,Queens,471,76.3,91.7,62.6,0.0,August,Monday,False,False
+2025-08-04,Staten Island,41,76.3,91.7,62.6,0.0,August,Monday,False,False
+2025-08-05,Bronx,347,76.9,87.8,67.8,0.0,August,Tuesday,False,False
+2025-08-05,Brooklyn,448,76.9,87.8,67.8,0.0,August,Tuesday,False,False
+2025-08-05,Manhattan,408,76.9,87.8,67.8,0.0,August,Tuesday,False,False
+2025-08-05,Queens,313,76.9,87.8,67.8,0.0,August,Tuesday,False,False
+2025-08-05,Staten Island,32,76.9,87.8,67.8,0.0,August,Tuesday,False,False
+2025-08-06,Bronx,369,74.5,83.4,68.5,0.9,August,Wednesday,False,True
+2025-08-06,Brooklyn,410,74.5,83.4,68.5,0.9,August,Wednesday,False,True
+2025-08-06,Manhattan,435,74.5,83.4,68.5,0.9,August,Wednesday,False,True
+2025-08-06,Queens,349,74.5,83.4,68.5,0.9,August,Wednesday,False,True
+2025-08-06,Staten Island,38,74.5,83.4,68.5,0.9,August,Wednesday,False,True
+2025-08-07,Bronx,372,73.3,83.4,66.2,0.0,August,Thursday,False,False
+2025-08-07,Brooklyn,461,73.3,83.4,66.2,0.0,August,Thursday,False,False
+2025-08-07,Manhattan,402,73.3,83.4,66.2,0.0,August,Thursday,False,False
+2025-08-07,Queens,405,73.3,83.4,66.2,0.0,August,Thursday,False,False
+2025-08-07,Staten Island,52,73.3,83.4,66.2,0.0,August,Thursday,False,False
+2025-08-08,Bronx,506,72.3,82.8,62.5,0.0,August,Friday,False,False
+2025-08-08,Brooklyn,605,72.3,82.8,62.5,0.0,August,Friday,False,False
+2025-08-08,Manhattan,562,72.3,82.8,62.5,0.0,August,Friday,False,False
+2025-08-08,Queens,547,72.3,82.8,62.5,0.0,August,Friday,False,False
+2025-08-08,Staten Island,47,72.3,82.8,62.5,0.0,August,Friday,False,False
+2025-08-09,Bronx,989,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-09,Brooklyn,1059,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-09,Manhattan,798,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-09,Queens,819,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-09,Staten Island,123,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-09,Unspecified,1,74.0,86.1,63.1,0.0,August,Saturday,True,False
+2025-08-10,Bronx,1155,78.5,92.0,65.0,0.0,August,Sunday,True,False
+2025-08-10,Brooklyn,930,78.5,92.0,65.0,0.0,August,Sunday,True,False
+2025-08-10,Manhattan,883,78.5,92.0,65.0,0.0,August,Sunday,True,False
+2025-08-10,Queens,936,78.5,92.0,65.0,0.0,August,Sunday,True,False
+2025-08-10,Staten Island,70,78.5,92.0,65.0,0.0,August,Sunday,True,False
+2025-08-11,Bronx,511,79.4,90.4,69.4,0.0,August,Monday,False,False
+2025-08-11,Brooklyn,495,79.4,90.4,69.4,0.0,August,Monday,False,False
+2025-08-11,Manhattan,392,79.4,90.4,69.4,0.0,August,Monday,False,False
+2025-08-11,Queens,374,79.4,90.4,69.4,0.0,August,Monday,False,False
+2025-08-11,Staten Island,34,79.4,90.4,69.4,0.0,August,Monday,False,False
+2025-08-12,Bronx,326,80.5,92.1,70.1,0.0,August,Tuesday,False,False
+2025-08-12,Brooklyn,383,80.5,92.1,70.1,0.0,August,Tuesday,False,False
+2025-08-12,Manhattan,388,80.5,92.1,70.1,0.0,August,Tuesday,False,False
+2025-08-12,Queens,243,80.5,92.1,70.1,0.0,August,Tuesday,False,False
+2025-08-12,Staten Island,52,80.5,92.1,70.1,0.0,August,Tuesday,False,False
+2025-08-13,Bronx,258,80.5,89.6,74.2,9.2,August,Wednesday,False,True
+2025-08-13,Brooklyn,307,80.5,89.6,74.2,9.2,August,Wednesday,False,True
+2025-08-13,Manhattan,333,80.5,89.6,74.2,9.2,August,Wednesday,False,True
+2025-08-13,Queens,268,80.5,89.6,74.2,9.2,August,Wednesday,False,True
+2025-08-13,Staten Island,18,80.5,89.6,74.2,9.2,August,Wednesday,False,True
+2025-08-14,Bronx,282,79.7,88.3,72.8,1.0,August,Thursday,False,True
+2025-08-14,Brooklyn,432,79.7,88.3,72.8,1.0,August,Thursday,False,True
+2025-08-14,Manhattan,352,79.7,88.3,72.8,1.0,August,Thursday,False,True
+2025-08-14,Queens,297,79.7,88.3,72.8,1.0,August,Thursday,False,True
+2025-08-14,Staten Island,28,79.7,88.3,72.8,1.0,August,Thursday,False,True
+2025-08-15,Bronx,546,79.6,90.6,73.1,0.0,August,Friday,False,False
+2025-08-15,Brooklyn,550,79.6,90.6,73.1,0.0,August,Friday,False,False
+2025-08-15,Manhattan,496,79.6,90.6,73.1,0.0,August,Friday,False,False
+2025-08-15,Queens,360,79.6,90.6,73.1,0.0,August,Friday,False,False
+2025-08-15,Staten Island,44,79.6,90.6,73.1,0.0,August,Friday,False,False
+2025-08-16,Bronx,754,78.2,87.1,72.4,4.9,August,Saturday,True,True
+2025-08-16,Brooklyn,992,78.2,87.1,72.4,4.9,August,Saturday,True,True
+2025-08-16,Manhattan,761,78.2,87.1,72.4,4.9,August,Saturday,True,True
+2025-08-16,Queens,697,78.2,87.1,72.4,4.9,August,Saturday,True,True
+2025-08-16,Staten Island,76,78.2,87.1,72.4,4.9,August,Saturday,True,True
+2025-08-17,Bronx,831,81.1,95.6,71.2,3.6,August,Sunday,True,True
+2025-08-17,Brooklyn,813,81.1,95.6,71.2,3.6,August,Sunday,True,True
+2025-08-17,Manhattan,563,81.1,95.6,71.2,3.6,August,Sunday,True,True
+2025-08-17,Queens,703,81.1,95.6,71.2,3.6,August,Sunday,True,True
+2025-08-17,Staten Island,71,81.1,95.6,71.2,3.6,August,Sunday,True,True
+2025-08-18,Bronx,426,69.9,75.1,65.4,0.0,August,Monday,False,False
+2025-08-18,Brooklyn,433,69.9,75.1,65.4,0.0,August,Monday,False,False
+2025-08-18,Manhattan,451,69.9,75.1,65.4,0.0,August,Monday,False,False
+2025-08-18,Queens,373,69.9,75.1,65.4,0.0,August,Monday,False,False
+2025-08-18,Staten Island,47,69.9,75.1,65.4,0.0,August,Monday,False,False
+2025-08-19,Bronx,331,69.5,75.6,63.6,0.0,August,Tuesday,False,False
+2025-08-19,Brooklyn,545,69.5,75.6,63.6,0.0,August,Tuesday,False,False
+2025-08-19,Manhattan,447,69.5,75.6,63.6,0.0,August,Tuesday,False,False
+2025-08-19,Queens,364,69.5,75.6,63.6,0.0,August,Tuesday,False,False
+2025-08-19,Staten Island,43,69.5,75.6,63.6,0.0,August,Tuesday,False,False
+2025-08-20,Bronx,280,67.5,72.9,60.6,2.6,August,Wednesday,False,True
+2025-08-20,Brooklyn,351,67.5,72.9,60.6,2.6,August,Wednesday,False,True
+2025-08-20,Manhattan,372,67.5,72.9,60.6,2.6,August,Wednesday,False,True
+2025-08-20,Queens,249,67.5,72.9,60.6,2.6,August,Wednesday,False,True
+2025-08-20,Staten Island,26,67.5,72.9,60.6,2.6,August,Wednesday,False,True
+2025-08-21,Bronx,334,65.1,71.3,60.2,0.0,August,Thursday,False,False
+2025-08-21,Brooklyn,444,65.1,71.3,60.2,0.0,August,Thursday,False,False
+2025-08-21,Manhattan,428,65.1,71.3,60.2,0.0,August,Thursday,False,False
+2025-08-21,Queens,391,65.1,71.3,60.2,0.0,August,Thursday,False,False
+2025-08-21,Staten Island,47,65.1,71.3,60.2,0.0,August,Thursday,False,False
+2025-08-22,Bronx,511,69.9,80.3,58.9,0.0,August,Friday,False,False
+2025-08-22,Brooklyn,717,69.9,80.3,58.9,0.0,August,Friday,False,False
+2025-08-22,Manhattan,686,69.9,80.3,58.9,0.0,August,Friday,False,False
+2025-08-22,Queens,568,69.9,80.3,58.9,0.0,August,Friday,False,False
+2025-08-22,Staten Island,47,69.9,80.3,58.9,0.0,August,Friday,False,False
+2025-08-23,Bronx,1004,71.7,82.4,63.0,0.0,August,Saturday,True,False
+2025-08-23,Brooklyn,1275,71.7,82.4,63.0,0.0,August,Saturday,True,False
+2025-08-23,Manhattan,942,71.7,82.4,63.0,0.0,August,Saturday,True,False
+2025-08-23,Queens,961,71.7,82.4,63.0,0.0,August,Saturday,True,False
+2025-08-23,Staten Island,121,71.7,82.4,63.0,0.0,August,Saturday,True,False
+2025-08-24,Bronx,1004,71.8,79.3,63.6,0.2,August,Sunday,True,True
+2025-08-24,Brooklyn,1031,71.8,79.3,63.6,0.2,August,Sunday,True,True
+2025-08-24,Manhattan,798,71.8,79.3,63.6,0.2,August,Sunday,True,True
+2025-08-24,Queens,932,71.8,79.3,63.6,0.2,August,Sunday,True,True
+2025-08-24,Staten Island,81,71.8,79.3,63.6,0.2,August,Sunday,True,True
+2025-08-25,Bronx,417,77.0,89.0,66.4,0.0,August,Monday,False,False
+2025-08-25,Brooklyn,456,77.0,89.0,66.4,0.0,August,Monday,False,False
+2025-08-25,Manhattan,444,77.0,89.0,66.4,0.0,August,Monday,False,False
+2025-08-25,Queens,431,77.0,89.0,66.4,0.0,August,Monday,False,False
+2025-08-25,Staten Island,50,77.0,89.0,66.4,0.0,August,Monday,False,False
+2025-08-26,Bronx,381,72.9,81.7,63.6,0.0,August,Tuesday,False,False
+2025-08-26,Brooklyn,488,72.9,81.7,63.6,0.0,August,Tuesday,False,False
+2025-08-26,Manhattan,487,72.9,81.7,63.6,0.0,August,Tuesday,False,False
+2025-08-26,Queens,393,72.9,81.7,63.6,0.0,August,Tuesday,False,False
+2025-08-26,Staten Island,57,72.9,81.7,63.6,0.0,August,Tuesday,False,False
+2025-08-27,Bronx,369,69.2,77.0,61.7,0.1,August,Wednesday,False,True
+2025-08-27,Brooklyn,522,69.2,77.0,61.7,0.1,August,Wednesday,False,True
+2025-08-27,Manhattan,544,69.2,77.0,61.7,0.1,August,Wednesday,False,True
+2025-08-27,Queens,385,69.2,77.0,61.7,0.1,August,Wednesday,False,True
+2025-08-27,Staten Island,41,69.2,77.0,61.7,0.1,August,Wednesday,False,True
+2025-08-28,Bronx,331,70.8,80.8,59.3,0.0,August,Thursday,False,False
+2025-08-28,Brooklyn,613,70.8,80.8,59.3,0.0,August,Thursday,False,False
+2025-08-28,Manhattan,510,70.8,80.8,59.3,0.0,August,Thursday,False,False
+2025-08-28,Queens,430,70.8,80.8,59.3,0.0,August,Thursday,False,False
+2025-08-28,Staten Island,55,70.8,80.8,59.3,0.0,August,Thursday,False,False
+2025-08-29,Bronx,511,72.1,81.5,64.0,0.0,August,Friday,False,False
+2025-08-29,Brooklyn,715,72.1,81.5,64.0,0.0,August,Friday,False,False
+2025-08-29,Manhattan,565,72.1,81.5,64.0,0.0,August,Friday,False,False
+2025-08-29,Queens,454,72.1,81.5,64.0,0.0,August,Friday,False,False
+2025-08-29,Staten Island,60,72.1,81.5,64.0,0.0,August,Friday,False,False
+2025-08-30,Bronx,844,68.3,78.4,57.6,0.0,August,Saturday,True,False
+2025-08-30,Brooklyn,1190,68.3,78.4,57.6,0.0,August,Saturday,True,False
+2025-08-30,Manhattan,960,68.3,78.4,57.6,0.0,August,Saturday,True,False
+2025-08-30,Queens,931,68.3,78.4,57.6,0.0,August,Saturday,True,False
+2025-08-30,Staten Island,136,68.3,78.4,57.6,0.0,August,Saturday,True,False
+2025-08-31,Bronx,1046,69.6,81.6,58.8,0.0,August,Sunday,True,False
+2025-08-31,Brooklyn,1382,69.6,81.6,58.8,0.0,August,Sunday,True,False
+2025-08-31,Manhattan,844,69.6,81.6,58.8,0.0,August,Sunday,True,False
+2025-08-31,Queens,1202,69.6,81.6,58.8,0.0,August,Sunday,True,False
+2025-08-31,Staten Island,141,69.6,81.6,58.8,0.0,August,Sunday,True,False
+2025-09-01,Bronx,755,70.9,80.0,61.8,0.0,September,Monday,False,False
+2025-09-01,Brooklyn,1362,70.9,80.0,61.8,0.0,September,Monday,False,False
+2025-09-01,Manhattan,637,70.9,80.0,61.8,0.0,September,Monday,False,False
+2025-09-01,Queens,799,70.9,80.0,61.8,0.0,September,Monday,False,False
+2025-09-01,Staten Island,75,70.9,80.0,61.8,0.0,September,Monday,False,False
+2025-09-02,Bronx,335,69.7,80.5,61.7,0.0,September,Tuesday,False,False
+2025-09-02,Brooklyn,508,69.7,80.5,61.7,0.0,September,Tuesday,False,False
+2025-09-02,Manhattan,457,69.7,80.5,61.7,0.0,September,Tuesday,False,False
+2025-09-02,Queens,329,69.7,80.5,61.7,0.0,September,Tuesday,False,False
+2025-09-02,Staten Island,47,69.7,80.5,61.7,0.0,September,Tuesday,False,False
+2025-09-03,Bronx,331,69.0,79.5,59.8,0.0,September,Wednesday,False,False
+2025-09-03,Brooklyn,458,69.0,79.5,59.8,0.0,September,Wednesday,False,False
+2025-09-03,Manhattan,433,69.0,79.5,59.8,0.0,September,Wednesday,False,False
+2025-09-03,Queens,351,69.0,79.5,59.8,0.0,September,Wednesday,False,False
+2025-09-03,Staten Island,40,69.0,79.5,59.8,0.0,September,Wednesday,False,False
+2025-09-04,Bronx,309,69.6,77.4,60.9,6.1,September,Thursday,False,True
+2025-09-04,Brooklyn,405,69.6,77.4,60.9,6.1,September,Thursday,False,True
+2025-09-04,Manhattan,417,69.6,77.4,60.9,6.1,September,Thursday,False,True
+2025-09-04,Queens,359,69.6,77.4,60.9,6.1,September,Thursday,False,True
+2025-09-04,Staten Island,27,69.6,77.4,60.9,6.1,September,Thursday,False,True
+2025-09-05,Bronx,456,74.4,83.2,64.6,3.2,September,Friday,False,True
+2025-09-05,Brooklyn,535,74.4,83.2,64.6,3.2,September,Friday,False,True
+2025-09-05,Manhattan,637,74.4,83.2,64.6,3.2,September,Friday,False,True
+2025-09-05,Queens,383,74.4,83.2,64.6,3.2,September,Friday,False,True
+2025-09-05,Staten Island,45,74.4,83.2,64.6,3.2,September,Friday,False,True
+2025-09-06,Bronx,638,74.3,86.7,65.3,20.8,September,Saturday,True,True
+2025-09-06,Brooklyn,799,74.3,86.7,65.3,20.8,September,Saturday,True,True
+2025-09-06,Manhattan,693,74.3,86.7,65.3,20.8,September,Saturday,True,True
+2025-09-06,Queens,481,74.3,86.7,65.3,20.8,September,Saturday,True,True
+2025-09-06,Staten Island,72,74.3,86.7,65.3,20.8,September,Saturday,True,True
+2025-09-07,Bronx,660,65.0,69.5,62.0,17.4,September,Sunday,True,True
+2025-09-07,Brooklyn,719,65.0,69.5,62.0,17.4,September,Sunday,True,True
+2025-09-07,Manhattan,642,65.0,69.5,62.0,17.4,September,Sunday,True,True
+2025-09-07,Queens,599,65.0,69.5,62.0,17.4,September,Sunday,True,True
+2025-09-07,Staten Island,60,65.0,69.5,62.0,17.4,September,Sunday,True,True
+2025-09-08,Bronx,353,63.5,71.0,55.4,0.0,September,Monday,False,False
+2025-09-08,Brooklyn,573,63.5,71.0,55.4,0.0,September,Monday,False,False
+2025-09-08,Manhattan,492,63.5,71.0,55.4,0.0,September,Monday,False,False
+2025-09-08,Queens,390,63.5,71.0,55.4,0.0,September,Monday,False,False
+2025-09-08,Staten Island,42,63.5,71.0,55.4,0.0,September,Monday,False,False
+2025-09-09,Bronx,319,63.7,72.2,55.6,0.0,September,Tuesday,False,False
+2025-09-09,Brooklyn,487,63.7,72.2,55.6,0.0,September,Tuesday,False,False
+2025-09-09,Manhattan,508,63.7,72.2,55.6,0.0,September,Tuesday,False,False
+2025-09-09,Queens,344,63.7,72.2,55.6,0.0,September,Tuesday,False,False
+2025-09-09,Staten Island,30,63.7,72.2,55.6,0.0,September,Tuesday,False,False
+2025-09-10,Bronx,341,64.2,69.2,59.4,5.0,September,Wednesday,False,True
+2025-09-10,Brooklyn,461,64.2,69.2,59.4,5.0,September,Wednesday,False,True
+2025-09-10,Manhattan,453,64.2,69.2,59.4,5.0,September,Wednesday,False,True
+2025-09-10,Queens,296,64.2,69.2,59.4,5.0,September,Wednesday,False,True
+2025-09-10,Staten Island,29,64.2,69.2,59.4,5.0,September,Wednesday,False,True
+2025-09-11,Bronx,362,70.0,80.4,59.5,0.0,September,Thursday,False,False
+2025-09-11,Brooklyn,543,70.0,80.4,59.5,0.0,September,Thursday,False,False
+2025-09-11,Manhattan,547,70.0,80.4,59.5,0.0,September,Thursday,False,False
+2025-09-11,Queens,341,70.0,80.4,59.5,0.0,September,Thursday,False,False
+2025-09-11,Staten Island,42,70.0,80.4,59.5,0.0,September,Thursday,False,False
+2025-09-12,Bronx,573,69.9,81.4,61.2,0.0,September,Friday,False,False
+2025-09-12,Brooklyn,719,69.9,81.4,61.2,0.0,September,Friday,False,False
+2025-09-12,Manhattan,668,69.9,81.4,61.2,0.0,September,Friday,False,False
+2025-09-12,Queens,455,69.9,81.4,61.2,0.0,September,Friday,False,False
+2025-09-12,Staten Island,64,69.9,81.4,61.2,0.0,September,Friday,False,False
+2025-09-13,Bronx,816,69.4,79.7,61.0,0.7,September,Saturday,True,True
+2025-09-13,Brooklyn,1173,69.4,79.7,61.0,0.7,September,Saturday,True,True
+2025-09-13,Manhattan,932,69.4,79.7,61.0,0.7,September,Saturday,True,True
+2025-09-13,Queens,844,69.4,79.7,61.0,0.7,September,Saturday,True,True
+2025-09-13,Staten Island,118,69.4,79.7,61.0,0.7,September,Saturday,True,True
+2025-09-14,Bronx,1032,72.3,85.6,62.5,0.5,September,Sunday,True,True
+2025-09-14,Brooklyn,987,72.3,85.6,62.5,0.5,September,Sunday,True,True
+2025-09-14,Manhattan,897,72.3,85.6,62.5,0.5,September,Sunday,True,True
+2025-09-14,Queens,913,72.3,85.6,62.5,0.5,September,Sunday,True,True
+2025-09-14,Staten Island,107,72.3,85.6,62.5,0.5,September,Sunday,True,True
+2025-09-15,Bronx,332,72.0,83.4,64.0,0.0,September,Monday,False,False
+2025-09-15,Brooklyn,460,72.0,83.4,64.0,0.0,September,Monday,False,False
+2025-09-15,Manhattan,481,72.0,83.4,64.0,0.0,September,Monday,False,False
+2025-09-15,Queens,356,72.0,83.4,64.0,0.0,September,Monday,False,False
+2025-09-15,Staten Island,31,72.0,83.4,64.0,0.0,September,Monday,False,False
+2025-09-16,Bronx,331,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-16,Brooklyn,456,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-16,Manhattan,477,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-16,Queens,363,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-16,Staten Island,38,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-16,Unspecified,1,68.6,76.1,63.4,0.0,September,Tuesday,False,False
+2025-09-17,Bronx,318,66.6,70.0,62.9,6.8,September,Wednesday,False,True
+2025-09-17,Brooklyn,447,66.6,70.0,62.9,6.8,September,Wednesday,False,True
+2025-09-17,Manhattan,355,66.6,70.0,62.9,6.8,September,Wednesday,False,True
+2025-09-17,Queens,355,66.6,70.0,62.9,6.8,September,Wednesday,False,True
+2025-09-17,Staten Island,19,66.6,70.0,62.9,6.8,September,Wednesday,False,True
+2025-09-18,Bronx,323,72.0,81.4,64.7,0.1,September,Thursday,False,True
+2025-09-18,Brooklyn,619,72.0,81.4,64.7,0.1,September,Thursday,False,True
+2025-09-18,Manhattan,453,72.0,81.4,64.7,0.1,September,Thursday,False,True
+2025-09-18,Queens,397,72.0,81.4,64.7,0.1,September,Thursday,False,True
+2025-09-18,Staten Island,42,72.0,81.4,64.7,0.1,September,Thursday,False,True
+2025-09-19,Bronx,553,72.6,82.6,64.3,0.0,September,Friday,False,False
+2025-09-19,Brooklyn,691,72.6,82.6,64.3,0.0,September,Friday,False,False
+2025-09-19,Manhattan,573,72.6,82.6,64.3,0.0,September,Friday,False,False
+2025-09-19,Queens,538,72.6,82.6,64.3,0.0,September,Friday,False,False
+2025-09-19,Staten Island,72,72.6,82.6,64.3,0.0,September,Friday,False,False
+2025-09-20,Bronx,1543,65.8,74.9,58.1,0.0,September,Saturday,True,False
+2025-09-20,Brooklyn,1132,65.8,74.9,58.1,0.0,September,Saturday,True,False
+2025-09-20,Manhattan,1027,65.8,74.9,58.1,0.0,September,Saturday,True,False
+2025-09-20,Queens,835,65.8,74.9,58.1,0.0,September,Saturday,True,False
+2025-09-20,Staten Island,123,65.8,74.9,58.1,0.0,September,Saturday,True,False
+2025-09-21,Bronx,1860,63.0,71.8,56.4,0.0,September,Sunday,True,False
+2025-09-21,Brooklyn,933,63.0,71.8,56.4,0.0,September,Sunday,True,False
+2025-09-21,Manhattan,862,63.0,71.8,56.4,0.0,September,Sunday,True,False
+2025-09-21,Queens,902,63.0,71.8,56.4,0.0,September,Sunday,True,False
+2025-09-21,Staten Island,80,63.0,71.8,56.4,0.0,September,Sunday,True,False
+2025-09-22,Bronx,1589,63.7,72.9,53.4,0.0,September,Monday,False,False
+2025-09-22,Brooklyn,508,63.7,72.9,53.4,0.0,September,Monday,False,False
+2025-09-22,Manhattan,445,63.7,72.9,53.4,0.0,September,Monday,False,False
+2025-09-22,Queens,453,63.7,72.9,53.4,0.0,September,Monday,False,False
+2025-09-22,Staten Island,44,63.7,72.9,53.4,0.0,September,Monday,False,False
+2025-09-23,Bronx,1359,73.0,85.1,62.0,6.6,September,Tuesday,False,True
+2025-09-23,Brooklyn,502,73.0,85.1,62.0,6.6,September,Tuesday,False,True
+2025-09-23,Manhattan,376,73.0,85.1,62.0,6.6,September,Tuesday,False,True
+2025-09-23,Queens,405,73.0,85.1,62.0,6.6,September,Tuesday,False,True
+2025-09-23,Staten Island,33,73.0,85.1,62.0,6.6,September,Tuesday,False,True
+2025-09-24,Bronx,318,71.4,80.0,65.0,4.7,September,Wednesday,False,True
+2025-09-24,Brooklyn,423,71.4,80.0,65.0,4.7,September,Wednesday,False,True
+2025-09-24,Manhattan,366,71.4,80.0,65.0,4.7,September,Wednesday,False,True
+2025-09-24,Queens,308,71.4,80.0,65.0,4.7,September,Wednesday,False,True
+2025-09-24,Staten Island,31,71.4,80.0,65.0,4.7,September,Wednesday,False,True
+2025-09-25,Bronx,584,71.7,76.8,67.7,46.9,September,Thursday,False,True
+2025-09-25,Brooklyn,372,71.7,76.8,67.7,46.9,September,Thursday,False,True
+2025-09-25,Manhattan,306,71.7,76.8,67.7,46.9,September,Thursday,False,True
+2025-09-25,Queens,338,71.7,76.8,67.7,46.9,September,Thursday,False,True
+2025-09-25,Staten Island,21,71.7,76.8,67.7,46.9,September,Thursday,False,True
+2025-09-26,Bronx,1098,72.1,79.8,65.5,0.0,September,Friday,False,False
+2025-09-26,Brooklyn,748,72.1,79.8,65.5,0.0,September,Friday,False,False
+2025-09-26,Manhattan,551,72.1,79.8,65.5,0.0,September,Friday,False,False
+2025-09-26,Queens,526,72.1,79.8,65.5,0.0,September,Friday,False,False
+2025-09-26,Staten Island,46,72.1,79.8,65.5,0.0,September,Friday,False,False
+2025-09-27,Bronx,779,69.3,75.9,62.4,0.1,September,Saturday,True,True
+2025-09-27,Brooklyn,1091,69.3,75.9,62.4,0.1,September,Saturday,True,True
+2025-09-27,Manhattan,930,69.3,75.9,62.4,0.1,September,Saturday,True,True
+2025-09-27,Queens,789,69.3,75.9,62.4,0.1,September,Saturday,True,True
+2025-09-27,Staten Island,68,69.3,75.9,62.4,0.1,September,Saturday,True,True
+2025-09-28,Bronx,1503,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-28,Brooklyn,1263,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-28,Manhattan,698,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-28,Queens,821,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-28,Staten Island,70,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-28,Unspecified,1,72.2,82.4,63.8,0.6,September,Sunday,True,True
+2025-09-29,Bronx,394,68.9,75.4,63.0,0.0,September,Monday,False,False
+2025-09-29,Brooklyn,478,68.9,75.4,63.0,0.0,September,Monday,False,False
+2025-09-29,Manhattan,438,68.9,75.4,63.0,0.0,September,Monday,False,False
+2025-09-29,Queens,556,68.9,75.4,63.0,0.0,September,Monday,False,False
+2025-09-29,Staten Island,40,68.9,75.4,63.0,0.0,September,Monday,False,False
+2025-09-30,Bronx,734,68.8,77.7,62.5,0.0,September,Tuesday,False,False
+2025-09-30,Brooklyn,490,68.8,77.7,62.5,0.0,September,Tuesday,False,False
+2025-09-30,Manhattan,496,68.8,77.7,62.5,0.0,September,Tuesday,False,False
+2025-09-30,Queens,407,68.8,77.7,62.5,0.0,September,Tuesday,False,False
+2025-09-30,Staten Island,43,68.8,77.7,62.5,0.0,September,Tuesday,False,False
+2025-10-01,Bronx,319,60.9,68.6,53.8,0.0,October,Wednesday,False,False
+2025-10-01,Brooklyn,541,60.9,68.6,53.8,0.0,October,Wednesday,False,False
+2025-10-01,Manhattan,458,60.9,68.6,53.8,0.0,October,Wednesday,False,False
+2025-10-01,Queens,354,60.9,68.6,53.8,0.0,October,Wednesday,False,False
+2025-10-01,Staten Island,46,60.9,68.6,53.8,0.0,October,Wednesday,False,False
+2025-10-02,Bronx,349,57.6,66.3,49.2,0.0,October,Thursday,False,False
+2025-10-02,Brooklyn,485,57.6,66.3,49.2,0.0,October,Thursday,False,False
+2025-10-02,Manhattan,485,57.6,66.3,49.2,0.0,October,Thursday,False,False
+2025-10-02,Queens,407,57.6,66.3,49.2,0.0,October,Thursday,False,False
+2025-10-02,Staten Island,47,57.6,66.3,49.2,0.0,October,Thursday,False,False
+2025-10-03,Bronx,1514,60.0,71.9,48.0,0.0,October,Friday,False,False
+2025-10-03,Brooklyn,736,60.0,71.9,48.0,0.0,October,Friday,False,False
+2025-10-03,Manhattan,638,60.0,71.9,48.0,0.0,October,Friday,False,False
+2025-10-03,Queens,523,60.0,71.9,48.0,0.0,October,Friday,False,False
+2025-10-03,Staten Island,63,60.0,71.9,48.0,0.0,October,Friday,False,False
+2025-10-04,Bronx,851,67.3,82.1,53.1,0.0,October,Saturday,True,False
+2025-10-04,Brooklyn,1212,67.3,82.1,53.1,0.0,October,Saturday,True,False
+2025-10-04,Manhattan,932,67.3,82.1,53.1,0.0,October,Saturday,True,False
+2025-10-04,Queens,850,67.3,82.1,53.1,0.0,October,Saturday,True,False
+2025-10-04,Staten Island,89,67.3,82.1,53.1,0.0,October,Saturday,True,False
+2025-10-05,Bronx,1426,70.6,85.7,57.9,0.0,October,Sunday,True,False
+2025-10-05,Brooklyn,854,70.6,85.7,57.9,0.0,October,Sunday,True,False
+2025-10-05,Manhattan,704,70.6,85.7,57.9,0.0,October,Sunday,True,False
+2025-10-05,Queens,892,70.6,85.7,57.9,0.0,October,Sunday,True,False
+2025-10-05,Staten Island,53,70.6,85.7,57.9,0.0,October,Sunday,True,False
+2025-10-06,Bronx,1127,68.5,80.5,58.3,0.0,October,Monday,False,False
+2025-10-06,Brooklyn,463,68.5,80.5,58.3,0.0,October,Monday,False,False
+2025-10-06,Manhattan,518,68.5,80.5,58.3,0.0,October,Monday,False,False
+2025-10-06,Queens,490,68.5,80.5,58.3,0.0,October,Monday,False,False
+2025-10-06,Staten Island,33,68.5,80.5,58.3,0.0,October,Monday,False,False
+2025-10-07,Bronx,1498,71.6,81.4,62.7,0.0,October,Tuesday,False,False
+2025-10-07,Brooklyn,469,71.6,81.4,62.7,0.0,October,Tuesday,False,False
+2025-10-07,Manhattan,348,71.6,81.4,62.7,0.0,October,Tuesday,False,False
+2025-10-07,Queens,376,71.6,81.4,62.7,0.0,October,Tuesday,False,False
+2025-10-07,Staten Island,46,71.6,81.4,62.7,0.0,October,Tuesday,False,False
+2025-10-08,Bronx,1923,65.9,70.7,55.1,5.4,October,Wednesday,False,True
+2025-10-08,Brooklyn,450,65.9,70.7,55.1,5.4,October,Wednesday,False,True
+2025-10-08,Manhattan,372,65.9,70.7,55.1,5.4,October,Wednesday,False,True
+2025-10-08,Queens,356,65.9,70.7,55.1,5.4,October,Wednesday,False,True
+2025-10-08,Staten Island,28,65.9,70.7,55.1,5.4,October,Wednesday,False,True
+2025-10-09,Bronx,477,53.3,59.1,45.6,0.0,October,Thursday,False,False
+2025-10-09,Brooklyn,478,53.3,59.1,45.6,0.0,October,Thursday,False,False
+2025-10-09,Manhattan,505,53.3,59.1,45.6,0.0,October,Thursday,False,False
+2025-10-09,Queens,315,53.3,59.1,45.6,0.0,October,Thursday,False,False
+2025-10-09,Staten Island,37,53.3,59.1,45.6,0.0,October,Thursday,False,False
+2025-10-10,Bronx,363,51.8,61.1,40.6,0.0,October,Friday,False,False
+2025-10-10,Brooklyn,582,51.8,61.1,40.6,0.0,October,Friday,False,False
+2025-10-10,Manhattan,597,51.8,61.1,40.6,0.0,October,Friday,False,False
+2025-10-10,Queens,336,51.8,61.1,40.6,0.0,October,Friday,False,False
+2025-10-10,Staten Island,46,51.8,61.1,40.6,0.0,October,Friday,False,False
+2025-10-11,Bronx,1407,58.2,66.1,49.2,1.4,October,Saturday,True,True
+2025-10-11,Brooklyn,904,58.2,66.1,49.2,1.4,October,Saturday,True,True
+2025-10-11,Manhattan,904,58.2,66.1,49.2,1.4,October,Saturday,True,True
+2025-10-11,Queens,674,58.2,66.1,49.2,1.4,October,Saturday,True,True
+2025-10-11,Staten Island,84,58.2,66.1,49.2,1.4,October,Saturday,True,True
+2025-10-12,Bronx,2372,58.7,61.7,55.5,15.5,October,Sunday,True,True
+2025-10-12,Brooklyn,738,58.7,61.7,55.5,15.5,October,Sunday,True,True
+2025-10-12,Manhattan,491,58.7,61.7,55.5,15.5,October,Sunday,True,True
+2025-10-12,Queens,539,58.7,61.7,55.5,15.5,October,Sunday,True,True
+2025-10-12,Staten Island,56,58.7,61.7,55.5,15.5,October,Sunday,True,True
+2025-10-13,Bronx,2207,56.6,58.8,54.0,31.6,October,Monday,False,True
+2025-10-13,Brooklyn,427,56.6,58.8,54.0,31.6,October,Monday,False,True
+2025-10-13,Manhattan,320,56.6,58.8,54.0,31.6,October,Monday,False,True
+2025-10-13,Queens,292,56.6,58.8,54.0,31.6,October,Monday,False,True
+2025-10-13,Staten Island,21,56.6,58.8,54.0,31.6,October,Monday,False,True
+2025-10-14,Bronx,1224,57.2,61.1,54.0,0.1,October,Tuesday,False,True
+2025-10-14,Brooklyn,424,57.2,61.1,54.0,0.1,October,Tuesday,False,True
+2025-10-14,Manhattan,403,57.2,61.1,54.0,0.1,October,Tuesday,False,True
+2025-10-14,Queens,299,57.2,61.1,54.0,0.1,October,Tuesday,False,True
+2025-10-14,Staten Island,22,57.2,61.1,54.0,0.1,October,Tuesday,False,True
+2025-10-15,Bronx,1578,59.6,67.7,50.7,0.0,October,Wednesday,False,False
+2025-10-15,Brooklyn,484,59.6,67.7,50.7,0.0,October,Wednesday,False,False
+2025-10-15,Manhattan,452,59.6,67.7,50.7,0.0,October,Wednesday,False,False
+2025-10-15,Queens,365,59.6,67.7,50.7,0.0,October,Wednesday,False,False
+2025-10-15,Staten Island,40,59.6,67.7,50.7,0.0,October,Wednesday,False,False
+2025-10-16,Bronx,1311,51.2,59.6,45.0,0.0,October,Thursday,False,False
+2025-10-16,Brooklyn,392,51.2,59.6,45.0,0.0,October,Thursday,False,False
+2025-10-16,Manhattan,459,51.2,59.6,45.0,0.0,October,Thursday,False,False
+2025-10-16,Queens,411,51.2,59.6,45.0,0.0,October,Thursday,False,False
+2025-10-16,Staten Island,28,51.2,59.6,45.0,0.0,October,Thursday,False,False
+2025-10-17,Bronx,345,52.1,62.7,44.9,0.0,October,Friday,False,False
+2025-10-17,Brooklyn,623,52.1,62.7,44.9,0.0,October,Friday,False,False
+2025-10-17,Manhattan,691,52.1,62.7,44.9,0.0,October,Friday,False,False
+2025-10-17,Queens,450,52.1,62.7,44.9,0.0,October,Friday,False,False
+2025-10-17,Staten Island,55,52.1,62.7,44.9,0.0,October,Friday,False,False
+2025-10-18,Bronx,1008,53.8,64.1,43.5,0.0,October,Saturday,True,False
+2025-10-18,Brooklyn,965,53.8,64.1,43.5,0.0,October,Saturday,True,False
+2025-10-18,Manhattan,795,53.8,64.1,43.5,0.0,October,Saturday,True,False
+2025-10-18,Queens,839,53.8,64.1,43.5,0.0,October,Saturday,True,False
+2025-10-18,Staten Island,96,53.8,64.1,43.5,0.0,October,Saturday,True,False
+2025-10-19,Bronx,1750,61.1,69.4,49.8,0.0,October,Sunday,True,False
+2025-10-19,Brooklyn,889,61.1,69.4,49.8,0.0,October,Sunday,True,False
+2025-10-19,Manhattan,831,61.1,69.4,49.8,0.0,October,Sunday,True,False
+2025-10-19,Queens,939,61.1,69.4,49.8,0.0,October,Sunday,True,False
+2025-10-19,Staten Island,54,61.1,69.4,49.8,0.0,October,Sunday,True,False
+2025-10-20,Bronx,424,59.8,68.1,51.5,10.2,October,Monday,False,True
+2025-10-20,Brooklyn,440,59.8,68.1,51.5,10.2,October,Monday,False,True
+2025-10-20,Manhattan,425,59.8,68.1,51.5,10.2,October,Monday,False,True
+2025-10-20,Queens,432,59.8,68.1,51.5,10.2,October,Monday,False,True
+2025-10-20,Staten Island,34,59.8,68.1,51.5,10.2,October,Monday,False,True
+2025-10-21,Bronx,1060,56.5,66.7,46.4,0.1,October,Tuesday,False,True
+2025-10-21,Brooklyn,410,56.5,66.7,46.4,0.1,October,Tuesday,False,True
+2025-10-21,Manhattan,463,56.5,66.7,46.4,0.1,October,Tuesday,False,True
+2025-10-21,Queens,480,56.5,66.7,46.4,0.1,October,Tuesday,False,True
+2025-10-21,Staten Island,49,56.5,66.7,46.4,0.1,October,Tuesday,False,True
+2025-10-22,Bronx,375,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-22,Brooklyn,377,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-22,Manhattan,414,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-22,Queens,436,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-22,Staten Island,41,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-22,Unspecified,1,56.5,62.0,51.0,1.5,October,Wednesday,False,True
+2025-10-23,Bronx,319,52.4,59.2,47.4,0.1,October,Thursday,False,True
+2025-10-23,Brooklyn,407,52.4,59.2,47.4,0.1,October,Thursday,False,True
+2025-10-23,Manhattan,490,52.4,59.2,47.4,0.1,October,Thursday,False,True
+2025-10-23,Queens,423,52.4,59.2,47.4,0.1,October,Thursday,False,True
+2025-10-23,Staten Island,29,52.4,59.2,47.4,0.1,October,Thursday,False,True
+2025-10-24,Bronx,313,50.4,58.8,42.5,0.0,October,Friday,False,False
+2025-10-24,Brooklyn,603,50.4,58.8,42.5,0.0,October,Friday,False,False
+2025-10-24,Manhattan,599,50.4,58.8,42.5,0.0,October,Friday,False,False
+2025-10-24,Queens,494,50.4,58.8,42.5,0.0,October,Friday,False,False
+2025-10-24,Staten Island,46,50.4,58.8,42.5,0.0,October,Friday,False,False
+2025-10-25,Bronx,902,50.6,58.0,42.4,0.0,October,Saturday,True,False
+2025-10-25,Brooklyn,916,50.6,58.0,42.4,0.0,October,Saturday,True,False
+2025-10-25,Manhattan,888,50.6,58.0,42.4,0.0,October,Saturday,True,False
+2025-10-25,Queens,682,50.6,58.0,42.4,0.0,October,Saturday,True,False
+2025-10-25,Staten Island,116,50.6,58.0,42.4,0.0,October,Saturday,True,False
+2025-10-26,Bronx,2813,50.3,57.9,44.2,0.1,October,Sunday,True,True
+2025-10-26,Brooklyn,844,50.3,57.9,44.2,0.1,October,Sunday,True,True
+2025-10-26,Manhattan,664,50.3,57.9,44.2,0.1,October,Sunday,True,True
+2025-10-26,Queens,705,50.3,57.9,44.2,0.1,October,Sunday,True,True
+2025-10-26,Staten Island,65,50.3,57.9,44.2,0.1,October,Sunday,True,True
+2025-10-27,Bronx,469,46.3,55.3,38.2,0.0,October,Monday,False,False
+2025-10-27,Brooklyn,447,46.3,55.3,38.2,0.0,October,Monday,False,False
+2025-10-27,Manhattan,588,46.3,55.3,38.2,0.0,October,Monday,False,False
+2025-10-27,Queens,421,46.3,55.3,38.2,0.0,October,Monday,False,False
+2025-10-27,Staten Island,38,46.3,55.3,38.2,0.0,October,Monday,False,False
+2025-10-28,Bronx,271,48.0,54.2,39.6,0.0,October,Tuesday,False,False
+2025-10-28,Brooklyn,402,48.0,54.2,39.6,0.0,October,Tuesday,False,False
+2025-10-28,Manhattan,476,48.0,54.2,39.6,0.0,October,Tuesday,False,False
+2025-10-28,Queens,428,48.0,54.2,39.6,0.0,October,Tuesday,False,False
+2025-10-28,Staten Island,32,48.0,54.2,39.6,0.0,October,Tuesday,False,False
+2025-10-29,Bronx,199,50.8,56.5,44.8,0.1,October,Wednesday,False,True
+2025-10-29,Brooklyn,335,50.8,56.5,44.8,0.1,October,Wednesday,False,True
+2025-10-29,Manhattan,415,50.8,56.5,44.8,0.1,October,Wednesday,False,True
+2025-10-29,Queens,387,50.8,56.5,44.8,0.1,October,Wednesday,False,True
+2025-10-29,Staten Island,31,50.8,56.5,44.8,0.1,October,Wednesday,False,True
+2025-10-30,Bronx,226,57.2,61.7,51.5,44.4,October,Thursday,False,True
+2025-10-30,Brooklyn,412,57.2,61.7,51.5,44.4,October,Thursday,False,True
+2025-10-30,Manhattan,377,57.2,61.7,51.5,44.4,October,Thursday,False,True
+2025-10-30,Queens,370,57.2,61.7,51.5,44.4,October,Thursday,False,True
+2025-10-30,Staten Island,30,57.2,61.7,51.5,44.4,October,Thursday,False,True
+2025-10-31,Bronx,305,53.1,56.4,48.8,0.0,October,Friday,False,False
+2025-10-31,Brooklyn,601,53.1,56.4,48.8,0.0,October,Friday,False,False
+2025-10-31,Manhattan,682,53.1,56.4,48.8,0.0,October,Friday,False,False
+2025-10-31,Queens,443,53.1,56.4,48.8,0.0,October,Friday,False,False
+2025-10-31,Staten Island,75,53.1,56.4,48.8,0.0,October,Friday,False,False
+2025-11-01,Bronx,491,50.3,58.0,44.8,0.0,November,Saturday,True,False
+2025-11-01,Brooklyn,1019,50.3,58.0,44.8,0.0,November,Saturday,True,False
+2025-11-01,Manhattan,1064,50.3,58.0,44.8,0.0,November,Saturday,True,False
+2025-11-01,Queens,672,50.3,58.0,44.8,0.0,November,Saturday,True,False
+2025-11-01,Staten Island,128,50.3,58.0,44.8,0.0,November,Saturday,True,False
+2025-11-02,Bronx,520,48.2,59.0,39.0,0.0,November,Sunday,True,False
+2025-11-02,Brooklyn,965,48.2,59.0,39.0,0.0,November,Sunday,True,False
+2025-11-02,Manhattan,767,48.2,59.0,39.0,0.0,November,Sunday,True,False
+2025-11-02,Queens,671,48.2,59.0,39.0,0.0,November,Sunday,True,False
+2025-11-02,Staten Island,67,48.2,59.0,39.0,0.0,November,Sunday,True,False
+2025-11-03,Bronx,256,50.4,57.2,43.2,0.1,November,Monday,False,True
+2025-11-03,Brooklyn,483,50.4,57.2,43.2,0.1,November,Monday,False,True
+2025-11-03,Manhattan,408,50.4,57.2,43.2,0.1,November,Monday,False,True
+2025-11-03,Queens,448,50.4,57.2,43.2,0.1,November,Monday,False,True
+2025-11-03,Staten Island,30,50.4,57.2,43.2,0.1,November,Monday,False,True
+2025-11-04,Bronx,277,51.5,58.8,44.6,0.0,November,Tuesday,False,False
+2025-11-04,Brooklyn,409,51.5,58.8,44.6,0.0,November,Tuesday,False,False
+2025-11-04,Manhattan,347,51.5,58.8,44.6,0.0,November,Tuesday,False,False
+2025-11-04,Queens,387,51.5,58.8,44.6,0.0,November,Tuesday,False,False
+2025-11-04,Staten Island,25,51.5,58.8,44.6,0.0,November,Tuesday,False,False
+2025-11-05,Bronx,229,52.5,65.1,39.1,1.6,November,Wednesday,False,True
+2025-11-05,Brooklyn,451,52.5,65.1,39.1,1.6,November,Wednesday,False,True
+2025-11-05,Manhattan,394,52.5,65.1,39.1,1.6,November,Wednesday,False,True
+2025-11-05,Queens,367,52.5,65.1,39.1,1.6,November,Wednesday,False,True
+2025-11-05,Staten Island,37,52.5,65.1,39.1,1.6,November,Wednesday,False,True
+2025-11-06,Bronx,235,48.4,54.8,39.7,0.0,November,Thursday,False,False
+2025-11-06,Brooklyn,443,48.4,54.8,39.7,0.0,November,Thursday,False,False
+2025-11-06,Manhattan,375,48.4,54.8,39.7,0.0,November,Thursday,False,False
+2025-11-06,Queens,481,48.4,54.8,39.7,0.0,November,Thursday,False,False
+2025-11-06,Staten Island,29,48.4,54.8,39.7,0.0,November,Thursday,False,False
+2025-11-07,Bronx,538,48.3,59.9,35.1,0.0,November,Friday,False,False
+2025-11-07,Brooklyn,467,48.3,59.9,35.1,0.0,November,Friday,False,False
+2025-11-07,Manhattan,519,48.3,59.9,35.1,0.0,November,Friday,False,False
+2025-11-07,Queens,462,48.3,59.9,35.1,0.0,November,Friday,False,False
+2025-11-07,Staten Island,57,48.3,59.9,35.1,0.0,November,Friday,False,False
+2025-11-08,Bronx,1217,57.5,65.3,52.2,4.8,November,Saturday,True,True
+2025-11-08,Brooklyn,866,57.5,65.3,52.2,4.8,November,Saturday,True,True
+2025-11-08,Manhattan,672,57.5,65.3,52.2,4.8,November,Saturday,True,True
+2025-11-08,Queens,684,57.5,65.3,52.2,4.8,November,Saturday,True,True
+2025-11-08,Staten Island,59,57.5,65.3,52.2,4.8,November,Saturday,True,True
+2025-11-09,Bronx,546,55.2,61.5,47.3,0.3,November,Sunday,True,True
+2025-11-09,Brooklyn,688,55.2,61.5,47.3,0.3,November,Sunday,True,True
+2025-11-09,Manhattan,553,55.2,61.5,47.3,0.3,November,Sunday,True,True
+2025-11-09,Queens,565,55.2,61.5,47.3,0.3,November,Sunday,True,True
+2025-11-09,Staten Island,54,55.2,61.5,47.3,0.3,November,Sunday,True,True
+2025-11-10,Bronx,245,49.2,56.3,34.2,11.8,November,Monday,False,True
+2025-11-10,Brooklyn,449,49.2,56.3,34.2,11.8,November,Monday,False,True
+2025-11-10,Manhattan,391,49.2,56.3,34.2,11.8,November,Monday,False,True
+2025-11-10,Queens,316,49.2,56.3,34.2,11.8,November,Monday,False,True
+2025-11-10,Staten Island,31,49.2,56.3,34.2,11.8,November,Monday,False,True
+2025-11-11,Bronx,842,36.4,39.9,33.3,0.5,November,Tuesday,False,True
+2025-11-11,Brooklyn,438,36.4,39.9,33.3,0.5,November,Tuesday,False,True
+2025-11-11,Manhattan,322,36.4,39.9,33.3,0.5,November,Tuesday,False,True
+2025-11-11,Queens,360,36.4,39.9,33.3,0.5,November,Tuesday,False,True
+2025-11-11,Staten Island,19,36.4,39.9,33.3,0.5,November,Tuesday,False,True
+2025-11-12,Bronx,2405,42.3,48.8,35.9,0.0,November,Wednesday,False,False
+2025-11-12,Brooklyn,359,42.3,48.8,35.9,0.0,November,Wednesday,False,False
+2025-11-12,Manhattan,397,42.3,48.8,35.9,0.0,November,Wednesday,False,False
+2025-11-12,Queens,283,42.3,48.8,35.9,0.0,November,Wednesday,False,False
+2025-11-12,Staten Island,28,42.3,48.8,35.9,0.0,November,Wednesday,False,False
+2025-11-13,Bronx,218,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-13,Brooklyn,438,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-13,Manhattan,429,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-13,Queens,404,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-13,Staten Island,34,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-13,Unspecified,1,45.0,50.8,39.3,1.8,November,Thursday,False,True
+2025-11-14,Bronx,321,43.4,50.2,37.1,0.0,November,Friday,False,False
+2025-11-14,Brooklyn,463,43.4,50.2,37.1,0.0,November,Friday,False,False
+2025-11-14,Manhattan,508,43.4,50.2,37.1,0.0,November,Friday,False,False
+2025-11-14,Queens,449,43.4,50.2,37.1,0.0,November,Friday,False,False
+2025-11-14,Staten Island,52,43.4,50.2,37.1,0.0,November,Friday,False,False
+2025-11-15,Bronx,529,42.6,48.9,34.3,0.8,November,Saturday,True,True
+2025-11-15,Brooklyn,604,42.6,48.9,34.3,0.8,November,Saturday,True,True
+2025-11-15,Manhattan,674,42.6,48.9,34.3,0.8,November,Saturday,True,True
+2025-11-15,Queens,544,42.6,48.9,34.3,0.8,November,Saturday,True,True
+2025-11-15,Staten Island,55,42.6,48.9,34.3,0.8,November,Saturday,True,True
+2025-11-16,Bronx,861,48.8,55.4,38.6,0.2,November,Sunday,True,True
+2025-11-16,Brooklyn,556,48.8,55.4,38.6,0.2,November,Sunday,True,True
+2025-11-16,Manhattan,467,48.8,55.4,38.6,0.2,November,Sunday,True,True
+2025-11-16,Queens,489,48.8,55.4,38.6,0.2,November,Sunday,True,True
+2025-11-16,Staten Island,55,48.8,55.4,38.6,0.2,November,Sunday,True,True
+2025-11-17,Bronx,331,39.1,43.1,34.5,0.0,November,Monday,False,False
+2025-11-17,Brooklyn,337,39.1,43.1,34.5,0.0,November,Monday,False,False
+2025-11-17,Manhattan,343,39.1,43.1,34.5,0.0,November,Monday,False,False
+2025-11-17,Queens,317,39.1,43.1,34.5,0.0,November,Monday,False,False
+2025-11-17,Staten Island,26,39.1,43.1,34.5,0.0,November,Monday,False,False
+2025-11-18,Bronx,261,40.3,46.2,33.5,0.0,November,Tuesday,False,False
+2025-11-18,Brooklyn,416,40.3,46.2,33.5,0.0,November,Tuesday,False,False
+2025-11-18,Manhattan,452,40.3,46.2,33.5,0.0,November,Tuesday,False,False
+2025-11-18,Queens,378,40.3,46.2,33.5,0.0,November,Tuesday,False,False
+2025-11-18,Staten Island,28,40.3,46.2,33.5,0.0,November,Tuesday,False,False
+2025-11-19,Bronx,265,40.4,47.0,34.8,4.6,November,Wednesday,False,True
+2025-11-19,Brooklyn,402,40.4,47.0,34.8,4.6,November,Wednesday,False,True
+2025-11-19,Manhattan,373,40.4,47.0,34.8,4.6,November,Wednesday,False,True
+2025-11-19,Queens,325,40.4,47.0,34.8,4.6,November,Wednesday,False,True
+2025-11-19,Staten Island,37,40.4,47.0,34.8,4.6,November,Wednesday,False,True
+2025-11-20,Bronx,930,37.8,46.2,31.9,0.0,November,Thursday,False,False
+2025-11-20,Brooklyn,467,37.8,46.2,31.9,0.0,November,Thursday,False,False
+2025-11-20,Manhattan,433,37.8,46.2,31.9,0.0,November,Thursday,False,False
+2025-11-20,Queens,380,37.8,46.2,31.9,0.0,November,Thursday,False,False
+2025-11-20,Staten Island,26,37.8,46.2,31.9,0.0,November,Thursday,False,False
+2025-11-21,Bronx,382,44.6,51.8,36.4,0.0,November,Friday,False,False
+2025-11-21,Brooklyn,482,44.6,51.8,36.4,0.0,November,Friday,False,False
+2025-11-21,Manhattan,497,44.6,51.8,36.4,0.0,November,Friday,False,False
+2025-11-21,Queens,431,44.6,51.8,36.4,0.0,November,Friday,False,False
+2025-11-21,Staten Island,32,44.6,51.8,36.4,0.0,November,Friday,False,False
+2025-11-22,Bronx,593,45.9,52.0,36.5,5.1,November,Saturday,True,True
+2025-11-22,Brooklyn,645,45.9,52.0,36.5,5.1,November,Saturday,True,True
+2025-11-22,Manhattan,662,45.9,52.0,36.5,5.1,November,Saturday,True,True
+2025-11-22,Queens,556,45.9,52.0,36.5,5.1,November,Saturday,True,True
+2025-11-22,Staten Island,39,45.9,52.0,36.5,5.1,November,Saturday,True,True
+2025-11-23,Bronx,970,39.0,45.8,30.4,0.0,November,Sunday,True,False
+2025-11-23,Brooklyn,606,39.0,45.8,30.4,0.0,November,Sunday,True,False
+2025-11-23,Manhattan,609,39.0,45.8,30.4,0.0,November,Sunday,True,False
+2025-11-23,Queens,614,39.0,45.8,30.4,0.0,November,Sunday,True,False
+2025-11-23,Staten Island,46,39.0,45.8,30.4,0.0,November,Sunday,True,False
+2025-11-24,Bronx,386,44.3,52.5,39.3,0.0,November,Monday,False,False
+2025-11-24,Brooklyn,397,44.3,52.5,39.3,0.0,November,Monday,False,False
+2025-11-24,Manhattan,375,44.3,52.5,39.3,0.0,November,Monday,False,False
+2025-11-24,Queens,413,44.3,52.5,39.3,0.0,November,Monday,False,False
+2025-11-24,Staten Island,33,44.3,52.5,39.3,0.0,November,Monday,False,False
+2025-11-25,Bronx,285,46.5,56.2,37.1,13.7,November,Tuesday,False,True
+2025-11-25,Brooklyn,354,46.5,56.2,37.1,13.7,November,Tuesday,False,True
+2025-11-25,Manhattan,316,46.5,56.2,37.1,13.7,November,Tuesday,False,True
+2025-11-25,Queens,336,46.5,56.2,37.1,13.7,November,Tuesday,False,True
+2025-11-25,Staten Island,24,46.5,56.2,37.1,13.7,November,Tuesday,False,True
+2025-11-26,Bronx,1669,55.6,59.7,48.8,1.1,November,Wednesday,False,True
+2025-11-26,Brooklyn,405,55.6,59.7,48.8,1.1,November,Wednesday,False,True
+2025-11-26,Manhattan,368,55.6,59.7,48.8,1.1,November,Wednesday,False,True
+2025-11-26,Queens,456,55.6,59.7,48.8,1.1,November,Wednesday,False,True
+2025-11-26,Staten Island,34,55.6,59.7,48.8,1.1,November,Wednesday,False,True
+2025-11-27,Bronx,1786,41.4,48.8,34.3,0.0,November,Thursday,False,False
+2025-11-27,Brooklyn,414,41.4,48.8,34.3,0.0,November,Thursday,False,False
+2025-11-27,Manhattan,352,41.4,48.8,34.3,0.0,November,Thursday,False,False
+2025-11-27,Queens,539,41.4,48.8,34.3,0.0,November,Thursday,False,False
+2025-11-27,Staten Island,38,41.4,48.8,34.3,0.0,November,Thursday,False,False
+2025-11-28,Bronx,2339,36.5,42.2,32.1,0.0,November,Friday,False,False
+2025-11-28,Brooklyn,348,36.5,42.2,32.1,0.0,November,Friday,False,False
+2025-11-28,Manhattan,361,36.5,42.2,32.1,0.0,November,Friday,False,False
+2025-11-28,Queens,315,36.5,42.2,32.1,0.0,November,Friday,False,False
+2025-11-28,Staten Island,39,36.5,42.2,32.1,0.0,November,Friday,False,False
+2025-11-29,Bronx,2502,35.2,42.4,31.4,0.0,November,Saturday,True,False
+2025-11-29,Brooklyn,463,35.2,42.4,31.4,0.0,November,Saturday,True,False
+2025-11-29,Manhattan,424,35.2,42.4,31.4,0.0,November,Saturday,True,False
+2025-11-29,Queens,361,35.2,42.4,31.4,0.0,November,Saturday,True,False
+2025-11-29,Staten Island,28,35.2,42.4,31.4,0.0,November,Saturday,True,False
+2025-11-30,Bronx,2632,37.3,40.8,31.4,3.3,November,Sunday,True,True
+2025-11-30,Brooklyn,502,37.3,40.8,31.4,3.3,November,Sunday,True,True
+2025-11-30,Manhattan,394,37.3,40.8,31.4,3.3,November,Sunday,True,True
+2025-11-30,Queens,377,37.3,40.8,31.4,3.3,November,Sunday,True,True
+2025-11-30,Staten Island,41,37.3,40.8,31.4,3.3,November,Sunday,True,True
+2025-12-01,Bronx,2194,37.3,42.9,30.0,0.0,December,Monday,False,False
+2025-12-01,Brooklyn,409,37.3,42.9,30.0,0.0,December,Monday,False,False
+2025-12-01,Manhattan,338,37.3,42.9,30.0,0.0,December,Monday,False,False
+2025-12-01,Queens,268,37.3,42.9,30.0,0.0,December,Monday,False,False
+2025-12-01,Staten Island,27,37.3,42.9,30.0,0.0,December,Monday,False,False
+2025-12-02,Bronx,2255,33.8,37.4,29.1,17.2,December,Tuesday,False,True
+2025-12-02,Brooklyn,345,33.8,37.4,29.1,17.2,December,Tuesday,False,True
+2025-12-02,Manhattan,298,33.8,37.4,29.1,17.2,December,Tuesday,False,True
+2025-12-02,Queens,241,33.8,37.4,29.1,17.2,December,Tuesday,False,True
+2025-12-02,Staten Island,26,33.8,37.4,29.1,17.2,December,Tuesday,False,True
+2025-12-03,Bronx,2236,33.9,39.7,29.7,0.0,December,Wednesday,False,False
+2025-12-03,Brooklyn,395,33.9,39.7,29.7,0.0,December,Wednesday,False,False
+2025-12-03,Manhattan,407,33.9,39.7,29.7,0.0,December,Wednesday,False,False
+2025-12-03,Queens,291,33.9,39.7,29.7,0.0,December,Wednesday,False,False
+2025-12-03,Staten Island,14,33.9,39.7,29.7,0.0,December,Wednesday,False,False
+2025-12-04,Bronx,2361,32.8,41.9,22.8,0.1,December,Thursday,False,True
+2025-12-04,Brooklyn,386,32.8,41.9,22.8,0.1,December,Thursday,False,True
+2025-12-04,Manhattan,343,32.8,41.9,22.8,0.1,December,Thursday,False,True
+2025-12-04,Queens,256,32.8,41.9,22.8,0.1,December,Thursday,False,True
+2025-12-04,Staten Island,25,32.8,41.9,22.8,0.1,December,Thursday,False,True
+2025-12-05,Bronx,1892,25.9,30.7,19.8,0.0,December,Friday,False,False
+2025-12-05,Brooklyn,418,25.9,30.7,19.8,0.0,December,Friday,False,False
+2025-12-05,Manhattan,386,25.9,30.7,19.8,0.0,December,Friday,False,False
+2025-12-05,Queens,304,25.9,30.7,19.8,0.0,December,Friday,False,False
+2025-12-05,Staten Island,25,25.9,30.7,19.8,0.0,December,Friday,False,False
+2025-12-06,Bronx,2572,33.0,39.9,28.8,0.4,December,Saturday,True,True
+2025-12-06,Brooklyn,604,33.0,39.9,28.8,0.4,December,Saturday,True,True
+2025-12-06,Manhattan,616,33.0,39.9,28.8,0.4,December,Saturday,True,True
+2025-12-06,Queens,355,33.0,39.9,28.8,0.4,December,Saturday,True,True
+2025-12-06,Staten Island,43,33.0,39.9,28.8,0.4,December,Saturday,True,True
+2025-12-07,Bronx,2308,34.8,41.1,28.9,0.0,December,Sunday,True,False
+2025-12-07,Brooklyn,625,34.8,41.1,28.9,0.0,December,Sunday,True,False
+2025-12-07,Manhattan,509,34.8,41.1,28.9,0.0,December,Sunday,True,False
+2025-12-07,Queens,460,34.8,41.1,28.9,0.0,December,Sunday,True,False
+2025-12-07,Staten Island,70,34.8,41.1,28.9,0.0,December,Sunday,True,False
+2025-12-08,Bronx,1781,28.2,35.2,21.4,0.0,December,Monday,False,False
+2025-12-08,Brooklyn,364,28.2,35.2,21.4,0.0,December,Monday,False,False
+2025-12-08,Manhattan,313,28.2,35.2,21.4,0.0,December,Monday,False,False
+2025-12-08,Queens,271,28.2,35.2,21.4,0.0,December,Monday,False,False
+2025-12-08,Staten Island,23,28.2,35.2,21.4,0.0,December,Monday,False,False
+2025-12-09,Bronx,2201,25.4,31.8,18.5,0.0,December,Tuesday,False,False
+2025-12-09,Brooklyn,338,25.4,31.8,18.5,0.0,December,Tuesday,False,False
+2025-12-09,Manhattan,295,25.4,31.8,18.5,0.0,December,Tuesday,False,False
+2025-12-09,Queens,259,25.4,31.8,18.5,0.0,December,Tuesday,False,False
+2025-12-09,Staten Island,31,25.4,31.8,18.5,0.0,December,Tuesday,False,False
+2025-12-10,Bronx,2262,36.9,43.7,30.8,3.1,December,Wednesday,False,True
+2025-12-10,Brooklyn,362,36.9,43.7,30.8,3.1,December,Wednesday,False,True
+2025-12-10,Manhattan,301,36.9,43.7,30.8,3.1,December,Wednesday,False,True
+2025-12-10,Queens,299,36.9,43.7,30.8,3.1,December,Wednesday,False,True
+2025-12-10,Staten Island,17,36.9,43.7,30.8,3.1,December,Wednesday,False,True
+2025-12-11,Bronx,1968,33.1,39.2,27.2,0.0,December,Thursday,False,False
+2025-12-11,Brooklyn,396,33.1,39.2,27.2,0.0,December,Thursday,False,False
+2025-12-11,Manhattan,361,33.1,39.2,27.2,0.0,December,Thursday,False,False
+2025-12-11,Queens,337,33.1,39.2,27.2,0.0,December,Thursday,False,False
+2025-12-11,Staten Island,20,33.1,39.2,27.2,0.0,December,Thursday,False,False
+2025-12-12,Bronx,2309,28.5,34.9,23.3,0.0,December,Friday,False,False
+2025-12-12,Brooklyn,435,28.5,34.9,23.3,0.0,December,Friday,False,False
+2025-12-12,Manhattan,456,28.5,34.9,23.3,0.0,December,Friday,False,False
+2025-12-12,Queens,326,28.5,34.9,23.3,0.0,December,Friday,False,False
+2025-12-12,Staten Island,29,28.5,34.9,23.3,0.0,December,Friday,False,False
+2025-12-13,Bronx,2447,31.0,38.8,24.0,1.1,December,Saturday,True,True
+2025-12-13,Brooklyn,543,31.0,38.8,24.0,1.1,December,Saturday,True,True
+2025-12-13,Manhattan,603,31.0,38.8,24.0,1.1,December,Saturday,True,True
+2025-12-13,Queens,387,31.0,38.8,24.0,1.1,December,Saturday,True,True
+2025-12-13,Staten Island,41,31.0,38.8,24.0,1.1,December,Saturday,True,True
+2025-12-14,Bronx,2314,26.6,32.7,16.6,11.4,December,Sunday,True,True
+2025-12-14,Brooklyn,500,26.6,32.7,16.6,11.4,December,Sunday,True,True
+2025-12-14,Manhattan,517,26.6,32.7,16.6,11.4,December,Sunday,True,True
+2025-12-14,Queens,371,26.6,32.7,16.6,11.4,December,Sunday,True,True
+2025-12-14,Staten Island,36,26.6,32.7,16.6,11.4,December,Sunday,True,True
+2025-12-15,Bronx,1879,20.9,26.8,16.6,0.0,December,Monday,False,False
+2025-12-15,Brooklyn,328,20.9,26.8,16.6,0.0,December,Monday,False,False
+2025-12-15,Manhattan,333,20.9,26.8,16.6,0.0,December,Monday,False,False
+2025-12-15,Queens,274,20.9,26.8,16.6,0.0,December,Monday,False,False
+2025-12-15,Staten Island,21,20.9,26.8,16.6,0.0,December,Monday,False,False
+2025-12-16,Bronx,1400,22.0,28.0,15.1,0.0,December,Tuesday,False,False
+2025-12-16,Brooklyn,395,22.0,28.0,15.1,0.0,December,Tuesday,False,False
+2025-12-16,Manhattan,388,22.0,28.0,15.1,0.0,December,Tuesday,False,False
+2025-12-16,Queens,322,22.0,28.0,15.1,0.0,December,Tuesday,False,False
+2025-12-16,Staten Island,19,22.0,28.0,15.1,0.0,December,Tuesday,False,False
+2025-12-17,Bronx,283,31.6,39.8,20.4,0.0,December,Wednesday,False,False
+2025-12-17,Brooklyn,438,31.6,39.8,20.4,0.0,December,Wednesday,False,False
+2025-12-17,Manhattan,401,31.6,39.8,20.4,0.0,December,Wednesday,False,False
+2025-12-17,Queens,286,31.6,39.8,20.4,0.0,December,Wednesday,False,False
+2025-12-17,Staten Island,27,31.6,39.8,20.4,0.0,December,Wednesday,False,False
+2025-12-18,Bronx,261,35.1,46.9,23.5,0.0,December,Thursday,False,False
+2025-12-18,Brooklyn,427,35.1,46.9,23.5,0.0,December,Thursday,False,False
+2025-12-18,Manhattan,479,35.1,46.9,23.5,0.0,December,Thursday,False,False
+2025-12-18,Queens,338,35.1,46.9,23.5,0.0,December,Thursday,False,False
+2025-12-18,Staten Island,35,35.1,46.9,23.5,0.0,December,Thursday,False,False
+2025-12-19,Bronx,273,47.6,58.1,28.2,26.2,December,Friday,False,True
+2025-12-19,Brooklyn,395,47.6,58.1,28.2,26.2,December,Friday,False,True
+2025-12-19,Manhattan,369,47.6,58.1,28.2,26.2,December,Friday,False,True
+2025-12-19,Queens,369,47.6,58.1,28.2,26.2,December,Friday,False,True
+2025-12-19,Staten Island,26,47.6,58.1,28.2,26.2,December,Friday,False,True
+2025-12-20,Bronx,382,32.0,36.4,28.2,0.0,December,Saturday,True,False
+2025-12-20,Brooklyn,492,32.0,36.4,28.2,0.0,December,Saturday,True,False
+2025-12-20,Manhattan,449,32.0,36.4,28.2,0.0,December,Saturday,True,False
+2025-12-20,Queens,394,32.0,36.4,28.2,0.0,December,Saturday,True,False
+2025-12-20,Staten Island,32,32.0,36.4,28.2,0.0,December,Saturday,True,False
+2025-12-21,Bronx,420,36.2,46.3,27.3,0.0,December,Sunday,True,False
+2025-12-21,Brooklyn,465,36.2,46.3,27.3,0.0,December,Sunday,True,False
+2025-12-21,Manhattan,400,36.2,46.3,27.3,0.0,December,Sunday,True,False
+2025-12-21,Queens,395,36.2,46.3,27.3,0.0,December,Sunday,True,False
+2025-12-21,Staten Island,32,36.2,46.3,27.3,0.0,December,Sunday,True,False
+2025-12-22,Bronx,245,31.1,37.6,26.5,0.0,December,Monday,False,False
+2025-12-22,Brooklyn,342,31.1,37.6,26.5,0.0,December,Monday,False,False
+2025-12-22,Manhattan,301,31.1,37.6,26.5,0.0,December,Monday,False,False
+2025-12-22,Queens,243,31.1,37.6,26.5,0.0,December,Monday,False,False
+2025-12-22,Staten Island,37,31.1,37.6,26.5,0.0,December,Monday,False,False
+2025-12-23,Bronx,241,34.6,37.6,32.9,2.9,December,Tuesday,False,True
+2025-12-23,Brooklyn,317,34.6,37.6,32.9,2.9,December,Tuesday,False,True
+2025-12-23,Manhattan,247,34.6,37.6,32.9,2.9,December,Tuesday,False,True
+2025-12-23,Queens,323,34.6,37.6,32.9,2.9,December,Tuesday,False,True
+2025-12-23,Staten Island,29,34.6,37.6,32.9,2.9,December,Tuesday,False,True
+2025-12-24,Bronx,372,38.0,45.4,29.0,0.0,December,Wednesday,False,False
+2025-12-24,Brooklyn,403,38.0,45.4,29.0,0.0,December,Wednesday,False,False
+2025-12-24,Manhattan,403,38.0,45.4,29.0,0.0,December,Wednesday,False,False
+2025-12-24,Queens,441,38.0,45.4,29.0,0.0,December,Wednesday,False,False
+2025-12-24,Staten Island,27,38.0,45.4,29.0,0.0,December,Wednesday,False,False
+2025-12-25,Bronx,526,35.6,47.2,26.2,0.0,December,Thursday,False,False
+2025-12-25,Brooklyn,436,35.6,47.2,26.2,0.0,December,Thursday,False,False
+2025-12-25,Manhattan,414,35.6,47.2,26.2,0.0,December,Thursday,False,False
+2025-12-25,Queens,444,35.6,47.2,26.2,0.0,December,Thursday,False,False
+2025-12-25,Staten Island,49,35.6,47.2,26.2,0.0,December,Thursday,False,False
+2025-12-26,Bronx,315,24.6,27.6,21.6,8.1,December,Friday,False,True
+2025-12-26,Brooklyn,365,24.6,27.6,21.6,8.1,December,Friday,False,True
+2025-12-26,Manhattan,271,24.6,27.6,21.6,8.1,December,Friday,False,True
+2025-12-26,Queens,301,24.6,27.6,21.6,8.1,December,Friday,False,True
+2025-12-26,Staten Island,42,24.6,27.6,21.6,8.1,December,Friday,False,True
+2025-12-27,Bronx,337,25.1,30.2,16.7,4.6,December,Saturday,True,True
+2025-12-27,Brooklyn,376,25.1,30.2,16.7,4.6,December,Saturday,True,True
+2025-12-27,Manhattan,321,25.1,30.2,16.7,4.6,December,Saturday,True,True
+2025-12-27,Queens,326,25.1,30.2,16.7,4.6,December,Saturday,True,True
+2025-12-27,Staten Island,27,25.1,30.2,16.7,4.6,December,Saturday,True,True
+2025-12-28,Bronx,371,22.2,35.9,11.2,0.9,December,Sunday,True,True
+2025-12-28,Brooklyn,427,22.2,35.9,11.2,0.9,December,Sunday,True,True
+2025-12-28,Manhattan,444,22.2,35.9,11.2,0.9,December,Sunday,True,True
+2025-12-28,Queens,341,22.2,35.9,11.2,0.9,December,Sunday,True,True
+2025-12-28,Staten Island,52,22.2,35.9,11.2,0.9,December,Sunday,True,True
+2025-12-29,Bronx,254,38.0,45.4,28.4,3.9,December,Monday,False,True
+2025-12-29,Brooklyn,374,38.0,45.4,28.4,3.9,December,Monday,False,True
+2025-12-29,Manhattan,321,38.0,45.4,28.4,3.9,December,Monday,False,True
+2025-12-29,Queens,279,38.0,45.4,28.4,3.9,December,Monday,False,True
+2025-12-29,Staten Island,24,38.0,45.4,28.4,3.9,December,Monday,False,True
+2025-12-30,Bronx,299,29.5,31.6,25.4,0.0,December,Tuesday,False,False
+2025-12-30,Brooklyn,343,29.5,31.6,25.4,0.0,December,Tuesday,False,False
+2025-12-30,Manhattan,261,29.5,31.6,25.4,0.0,December,Tuesday,False,False
+2025-12-30,Queens,269,29.5,31.6,25.4,0.0,December,Tuesday,False,False
+2025-12-30,Staten Island,35,29.5,31.6,25.4,0.0,December,Tuesday,False,False
+2025-12-31,Bronx,401,28.2,31.6,25.4,0.0,December,Wednesday,False,False
+2025-12-31,Brooklyn,390,28.2,31.6,25.4,0.0,December,Wednesday,False,False
+2025-12-31,Manhattan,446,28.2,31.6,25.4,0.0,December,Wednesday,False,False
+2025-12-31,Queens,348,28.2,31.6,25.4,0.0,December,Wednesday,False,False
+2025-12-31,Staten Island,52,28.2,31.6,25.4,0.0,December,Wednesday,False,False
