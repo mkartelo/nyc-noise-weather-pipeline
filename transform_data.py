@@ -1,107 +1,155 @@
 import pandas as pd
 
-# Load both datasets
-noise = pd.read_csv("noise_2025.csv", parse_dates=["date"])
-weather = pd.read_csv("weather_2025.csv", parse_dates=["date"])
 
-# Standardize borough names
-noise["borough"] = noise["borough"].str.strip().str.title()
+def validate_data(noise, weather):
+    """Check the quality and completeness of both datasets."""
 
-# Validate data quality
-expected_dates = pd.date_range("2025-01-01", "2025-12-31")
+    expected_dates = pd.date_range("2025-01-01", "2025-12-31")
 
-if noise.isnull().any().any() or weather.isnull().any().any():
-    raise ValueError("Missing values detected")
+    if noise.isnull().any().any() or weather.isnull().any().any():
+        raise ValueError("Missing values detected")
 
-if noise.duplicated(["date", "borough"]).any():
-    raise ValueError("Duplicate noise records detected")
+    if noise.duplicated(["date", "borough"]).any():
+        raise ValueError("Duplicate noise records detected")
 
-if weather["date"].duplicated().any():
-    raise ValueError("Duplicate weather dates detected")
+    if weather["date"].duplicated().any():
+        raise ValueError("Duplicate weather dates detected")
 
-if set(noise["date"]) != set(expected_dates):
-    raise ValueError("Incomplete noise date range")
+    if set(noise["date"]) != set(expected_dates):
+        raise ValueError("Incomplete noise date range")
 
-if set(weather["date"]) != set(expected_dates):
-    raise ValueError("Incomplete weather date range")
+    if set(weather["date"]) != set(expected_dates):
+        raise ValueError("Incomplete weather date range")
 
-# Merge noise and weather data by date
-merged = pd.merge(
-    noise,
-    weather,
-    on="date",
-    how="left",
-    validate="many_to_one"
-)
+    if (noise["complaints"] < 0).any():
+        raise ValueError("Negative complaint counts detected")
 
-# Create additional variables for analysis
-merged["month"] = merged["date"].dt.month_name()
-merged["day_of_week"] = merged["date"].dt.day_name()
-merged["is_weekend"] = merged["date"].dt.day_of_week >= 5
-merged["rainy_day"] = merged["precipitation_mm"] > 0
+    if (weather["precipitation_mm"] < 0).any():
+        raise ValueError("Invalid precipitation values detected")
 
-# Calculate total daily complaints across NYC
-daily = noise.groupby("date", as_index=False)["complaints"].sum()
+    print("Data validation passed!")
 
-daily = daily.merge(
-    weather,
-    on="date",
-    how="left",
-    validate="one_to_one"
-)
 
-daily["month"] = daily["date"].dt.month_name()
-daily["day_of_week"] = daily["date"].dt.day_name()
-daily["is_weekend"] = daily["date"].dt.day_of_week >= 5
-daily["rainy_day"] = daily["precipitation_mm"] > 0
+def add_features(df):
+    """Create calendar and weather variables for analysis."""
 
-# Categorize days based on average temperature
-daily["temperature_category"] = pd.cut(
-    daily["avg_temperature"],
-    bins=[float("-inf"), 40, 60, 80, float("inf")],
-    labels=["Cold", "Cool", "Warm", "Hot"],
-    right=False
-)
+    df = df.copy()
 
-# Compare complaints across temperature categories
-temperature_summary = daily.groupby(
-    "temperature_category", observed=True
-)["complaints"].agg(["count", "mean", "sum"])
+    df["month"] = df["date"].dt.month_name()
+    df["day_of_week"] = df["date"].dt.day_name()
+    df["is_weekend"] = df["date"].dt.day_of_week >= 5
+    df["rainy_day"] = df["precipitation_mm"] > 0
 
-temperature_summary.columns = [
-    "number_of_days",
-    "average_daily_complaints",
-    "total_complaints"
-]
+    return df
 
-print("\nComplaints by temperature category:")
-print(temperature_summary.round(2))
-# Save processed datasets
-merged.to_csv("merged_2025.csv", index=False)
-daily.to_csv("daily_2025.csv", index=False)
 
-# Display results
-print("Data validation passed!")
+def categorize_temperature(df):
+    """Group days into four temperature categories."""
 
-print("\nMerged dataset dimensions:")
-print(merged.shape)
+    return pd.cut(
+        df["avg_temperature"],
+        bins=[float("-inf"), 40, 60, 80, float("inf")],
+        labels=["Cold", "Cool", "Warm", "Hot"],
+        right=False
+    )
 
-print("\nDaily dataset dimensions:")
-print(daily.shape)
 
-print("\nFirst five rows:")
-print(daily.head())
+def transform_data(noise, weather):
+    """Clean, validate, aggregate and merge the datasets."""
 
-print("\nTotal complaints:")
-print(daily["complaints"].sum())
+    noise = noise.copy()
+    weather = weather.copy()
 
-print("\nAverage complaints on weekdays vs weekends:")
-print(daily.groupby("is_weekend")["complaints"].mean())
+    noise["borough"] = noise["borough"].str.strip().str.title()
 
-print("\nAverage complaints on wet vs dry days:")
-print(daily.groupby("rainy_day")["complaints"].mean())
+    validate_data(noise, weather)
 
-print("\nTemperature and complaint correlation:")
-print(daily["avg_temperature"].corr(daily["complaints"]))
+    merged = pd.merge(
+        noise,
+        weather,
+        on="date",
+        how="left",
+        validate="many_to_one"
+    )
 
-print("\nBoth processed datasets saved successfully!")
+    merged = add_features(merged)
+
+    daily = noise.groupby(
+        "date", as_index=False
+    )["complaints"].sum()
+
+    daily = daily.merge(
+        weather,
+        on="date",
+        how="left",
+        validate="one_to_one"
+    )
+
+    daily = add_features(daily)
+
+    daily["temperature_category"] = categorize_temperature(daily)
+
+    if daily["complaints"].sum() != noise["complaints"].sum():
+        raise ValueError("Complaint totals changed during transformation")
+
+    return merged, daily
+
+
+def display_summary(daily):
+    """Display the main analytical findings."""
+
+    temperature_summary = daily.groupby(
+        "temperature_category", observed=True
+    )["complaints"].agg(["count", "mean", "sum"])
+
+    temperature_summary.columns = [
+        "number_of_days",
+        "average_daily_complaints",
+        "total_complaints"
+    ]
+
+    print("\nComplaints by temperature category:")
+    print(temperature_summary.round(2))
+
+    print("\nTotal complaints:")
+    print(daily["complaints"].sum())
+
+    print("\nAverage complaints on weekdays vs weekends:")
+    print(daily.groupby("is_weekend")["complaints"].mean())
+
+    print("\nAverage complaints on wet vs dry days:")
+    print(daily.groupby("rainy_day")["complaints"].mean())
+
+    print("\nTemperature and complaint correlation:")
+    print(daily["avg_temperature"].corr(daily["complaints"]))
+
+
+def main():
+    """Run the transformation and save processed datasets."""
+
+    noise = pd.read_csv(
+        "noise_2025.csv", parse_dates=["date"]
+    )
+
+    weather = pd.read_csv(
+        "weather_2025.csv", parse_dates=["date"]
+    )
+
+    merged, daily = transform_data(noise, weather)
+
+    merged.to_csv("merged_2025.csv", index=False)
+    daily.to_csv("daily_2025.csv", index=False)
+
+    print("\nMerged dataset dimensions:")
+    print(merged.shape)
+
+    print("\nDaily dataset dimensions:")
+    print(daily.shape)
+
+    display_summary(daily)
+
+    print("\nBoth processed datasets saved successfully!")
+
+
+if __name__ == "__main__":
+    main()
