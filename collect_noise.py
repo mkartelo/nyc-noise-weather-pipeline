@@ -17,6 +17,7 @@ params = {
 }
 
 
+# Retry temporary API failures
 for attempt in range(3):
     try:
         print(f"Request attempt {attempt + 1} of 3", flush=True)
@@ -28,16 +29,23 @@ for attempt in range(3):
         response.raise_for_status()
         break
 
-    except (requests.exceptions.Timeout,
-            requests.exceptions.ConnectionError):
+    except requests.exceptions.RequestException as error:
+
+        if isinstance(error, requests.exceptions.HTTPError):
+            status = error.response.status_code
+
+            if status not in [429, 500, 502, 503, 504]:
+                raise SystemExit(f"API request failed: {error}")
+
+        print(f"API request failed: {error}", flush=True)
 
         if attempt == 2:
             raise SystemExit(
-                "NYC Open Data API is not responding. "
-                "Try again later or use cached data."
+                "Unable to retrieve live data after three attempts. "
+                "Use python run_pipeline.py --cached instead."
             )
 
-        print("Connection failed. Retrying...", flush=True)
+        print("Retrying in 5 seconds...", flush=True)
         time.sleep(5)
 
 df = pd.DataFrame(response.json())
